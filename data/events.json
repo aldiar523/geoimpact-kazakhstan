@@ -1,9 +1,253 @@
 {
-  "generated_at": "2026-12-04T13:26:25.506748+00:00",
-  "lookback_start": "2026-11-04",
-  "lookback_end": "2026-12-04",
+  "generated_at": "2026-12-05T07:44:06.753206+00:00",
+  "lookback_start": "2026-11-05",
+  "lookback_end": "2026-12-05",
   "status": "Provisional reported developments: eventness and Kazakhstan linkage screened; facts and impacts not independently verified",
   "events": [
+    {
+      "id": "f92c13bd847764ea75",
+      "title": "Multiple reported tanker attacks and incidents near Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1B1Mzl4T2syZGF1b0dRT25QNE5HOWJrUVpvYkxpRnVOa3IwX1FzcVJnQzBVX3hPQlpCbTRlVlJSWjJHY3VPelBmRlRoT2tlWFk0X0hSc0tOR3lRdzgyVGRQVEkteTd4VTlPa2lNbVZFZndzMXJ3YzFuRzQ5N1J0RWZLSzRBeGZiZU1qcFRzYkNuM1ItaG1iSVFzcExZYVRGOFVLMEhISnR4cmduNTBGZE9SRlV4UG01cTNLS2hoeTZXdw?oc=5",
+      "summary": "Related reporting grouped as one continuing situation. Individual incidents, dates and evidence remain in the linked articles. Iran says 3 oil tankers exploded in Strait of Hormuz after striking naval mines Anadolu Ajansı",
+      "published": "2026-12-04T09:47:17+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-04T13:26:13.676666+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Corroborated reporting; primary evidence missing",
+      "evidence_sources_count": 2,
+      "human_reviewed": false,
+      "triage": {
+        "included": true,
+        "kind": "reported action",
+        "score": 7,
+        "priority": "high",
+        "reason": "global commodity or infrastructure channel; concrete reported development",
+        "source_role": "Publication count does not establish independent corroboration"
+      },
+      "news_group_id": "event-f92c13bd847764ea75",
+      "situation_cluster": "hormuz-tanker-incidents",
+      "article_count": 9,
+      "publisher_names": [
+        "a news",
+        "anadolu ajansı",
+        "mehr news agency",
+        "operativ media",
+        "tasnim"
+      ],
+      "publisher_count_heuristic": 5,
+      "related_sources": [
+        {
+          "title": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz - Anadolu Ajansı",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlpEZHdVXzVuR1VEeUg1aGtwa0cxeUx2ejU0V21hekNXNlBPbnJZeTJndEUtekp2VGhQZ00zalpQZS1SY1FxOUkyQ2xXT1pnWE1hSTRDbFdCWVRiQ1A3d2ozQ2RiUXQzN3NmYnFteFd6U1lJVHF5VGhJbjZNR1dSOTJjWFdESlcxWDFXQjVKN2hGOS0yLXNKeTJRUzc4ZHAyWGd4bXE0RGpYcmNmWEh0OGs3aEpJQm1JQWdfbmZCMWN0akM3bGw0?oc=5",
+          "published": "2026-12-04T20:52:03+00:00",
+          "publisher_guess": "anadolu ajansı"
+        },
+        {
+          "title": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz - A News",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmFxOTBzc2s2NzYxUEM0N0JNOVE3dWNka2FpX0JpS01lSFpTbl9kTlZjUDN3T2lJWEMtbnNOVXRTOE00SG1oTHgtNWN1RGlwQl92Yms4eVJNU29RNElGdGRRZm9QWlBPRWZ2Wk1YM0N5N1FLMDlMdFl6Y0d0WVMwWWpMakxJWUNGSUVMV1AzcGlzV2VJczFoNjN0NE9ZYkNTYTlkRTlIazlSdEpWN0hYQm1JOUdfZHNQ?oc=5",
+          "published": "2026-12-04T20:40:55+00:00",
+          "publisher_guess": "a news"
+        },
+        {
+          "title": "Iran says 3 oil tankers exploded in Strait of Hormuz after striking naval mines - Anadolu Ajansı",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1B1Mzl4T2syZGF1b0dRT25QNE5HOWJrUVpvYkxpRnVOa3IwX1FzcVJnQzBVX3hPQlpCbTRlVlJSWjJHY3VPelBmRlRoT2tlWFk0X0hSc0tOR3lRdzgyVGRQVEkteTd4VTlPa2lNbVZFZndzMXJ3YzFuRzQ5N1J0RWZLSzRBeGZiZU1qcFRzYkNuM1ItaG1iSVFzcExZYVRGOFVLMEhISnR4cmduNTBGZE9SRlV4UG01cTNLS2hoeTZXdw?oc=5",
+          "published": "2026-12-04T09:47:17+00:00",
+          "publisher_guess": "anadolu ajansı"
+        },
+        {
+          "title": "Tanker explodes after striking naval mine in Strait of Hormuz, says Iran - Anadolu Ajansı",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWxlU0RrRmZFdmxtdmR1QlI0MGp4ZXNZampQdDNtNzVpZnFkTlh3U3pUWnNPRlc4SVRLQWMzem82R3BINmFDd0RHa3Exa2J0b3pqSW1BLWZORmU3cTlsalJHbUVSQlpxNjhUMWJONjA5TXFTNXFjaDBlQVFOSkl4NXJSdG52dERaY3lpMjNBOVYyc1ZGbHMwbzZXMF9qY1VTVTVXVUZ3cGpSQQ?oc=5",
+          "published": "2026-12-03T13:42:05+00:00",
+          "publisher_guess": "anadolu ajansı"
+        },
+        {
+          "title": "Tanker explodes after striking naval mine in Strait of Hormuz, says Iran - A News",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2Z2ZFB5b01aTHlCUHpwMWRnU2hPMklidjJQVFpTZXd6elA4Z1p2VTc3emQtcmhNdjhQaTByZmF1bVNTcy1pLVQ2bWJsUEN1ZVRGc1JsMjZoN0JHSFNSQkdJZXhXRy1HcENLeHpOcnZ3ZXNOakhCdlVPZ3ZiSXlSWWRaZ1gxaEt3MURrZHVKQ2VSUkNnNmwwT2ZQRlBOLW9JcUFXWnFELW5lc2FSWFlFdTZxbms2bmV1bVVr?oc=5",
+          "published": "2026-12-03T11:05:58+00:00",
+          "publisher_guess": "a news"
+        },
+        {
+          "title": "Tanker explodes after striking naval mine in Strait of Hormuz, says Iran - Anadolu Ajansı",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZTMzd0F4RUxiajZTZ1FMT2NMaHBaN2h6R0U2S1BZLXMxaklmV0tDcXJxRUc3YTdFeTZjM190T29zNExJaUdtazN1TTdqZEJXaVoxdy1wUGRRZjdnS2F2bDBBSWV3bXZlaTFfc094WFdYSFNqaTFGMl9jd2xpN01TOFlTR1hmR2tqMUtPRkdjX3RZZnduVnAzc1FfRlNxVDA3OEJKaEhLa1Q1b25wbHl3VUJQdG80TWc?oc=5",
+          "published": "2026-12-03T09:20:46+00:00",
+          "publisher_guess": "anadolu ajansı"
+        },
+        {
+          "title": "Yet another oil tanker explodes east of Strait of Hormuz - Mehr News Agency",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXk4SzB6VFB1VGxKSW9aQkhMRE9RcWtGczNZcXkydm5GUHlwU3hBX2dSTWtwd2dEbFRvNWhEaXIzQVpNLXRiRTdXc2RvWmlqa1RfU3JiNGk1NkY5TWl5dHdnZFg2eDdrZkgybHRUak43TkpaaGZ1QU9xWU4zLWRkcjFtaUYzTTVLY3UtNmxCd0pRdnBjMGk4?oc=5",
+          "published": "2026-12-03T09:09:00+00:00",
+          "publisher_guess": "mehr news agency"
+        },
+        {
+          "title": "Third Tanker Explodes in Southern Strait of Hormuz in One Day - Tasnim",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazFmZVJ5NXAwSndzYWNZSDdkZmc5OHRYdmVpLUVvLWhQcndiZmcwUFIwem9PamZfZlRCbWppZURRaVlwZW1PWUJ5UkRTYjBZb0thamg2aFZ1ajladXFJbnBjZHdsX3dza2FLMElPZUlZZHI2VVJua3dZOVZfM0RreDlSUWtVeV9vOERMZXRHc1JXZUpEX3FBTzNFZTVhZ0RjT2ZmbWFTdlF5Ni1mNU51dERpY3rSAboBQVVfeXFMUExNcU4zdHU2M19pd1ZVTnJPR3JOalFpZWdXMDFSSGxDSWM1eVMyNkllb0xxNzk3RkxnLUNRa1BkaVVTTE1EZS1xTDBYdzV2TE9pYkNxTFNabmhZRm8ya2ViWlI3MDdzZXhRejlMQ1pMR2Iwc0NFNUxFdzRTZzZQb3hsWW5OT2dFdUZ6OWg1SmxLOUlCNW9fS2xydXFNUTZfdkVZQWRYNV9kUXpES1NpLUhZb1hRZGRhbWpn?oc=5",
+          "published": "2026-12-01T13:16:36+00:00",
+          "publisher_guess": "tasnim"
+        },
+        {
+          "title": "SEPAH: Oil tanker explodes south of Strait of Hormuz - Operativ Media",
+          "source": "Archive Kazakhstan MENA recent",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenhxcXVMaGdtZndHNWN4ckdGUnNMRHZBMURjM2hES05EMlFZdHZFUnBYMlExUFJPWXFfclhoUWhzbTR3ektXZV82ZUpMOU9YX2lNbFB3bDNqMUVFc1d2eTVmN3JsaVE3ZEl2MU9qbHVCNVMwUzJySVNxMDZ0SFJPc2UtcEt4MHpNNUFCdjhWU25WSEt4OVE?oc=5",
+          "published": "2026-12-01T11:10:00+00:00",
+          "publisher_guess": "operativ media"
+        }
+      ],
+      "article_ids": [
+        "605445ff619153c0ba",
+        "0021f8b325cc1e915e",
+        "f92c13bd847764ea75",
+        "bd09951aef8f05c68d",
+        "b8e0edb27ca2d1c9f8",
+        "c75b7236fb12894359",
+        "e82824afc35313828e",
+        "e8ed2256e97185b60e",
+        "ad235ab3cca66a6f5d"
+      ],
+      "event_status": "Reported event candidate — not independently verified"
+    },
+    {
+      "id": "79d4b1ead3e71ada2c",
+      "title": "Kazakhstan Ratifies Protocol to Simplify Road Freight Transport With Turkmenistan - business.com.tm",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkFMdWJTbXJDRW5wd1ZXRndGZnhpRUwwak5mVE5KeGJzbEI4Wm16VmdISVBERHUtUjFyNlowUkY5VFJ5QW10djRELUt2bEVmeV9NT2NKZHhIdEc1cXVYNjJrZm90UWdOeGhNLTVlUVFvbU93NVBIWDN3endRUkRSMEl6eF9ZZkF3TS0ycnpfTW1JcEFGMGlGb09TengtQXhFOEJINnJ6b1A2eUQ5a00ySGVSOUotR00?oc=5",
+      "summary": "Kazakhstan Ratifies Protocol to Simplify Road Freight Transport With Turkmenistan business.com.tm",
+      "published": "2026-12-04T04:59:18+00:00",
+      "source": "Archive Kazakhstan Caspian recent",
+      "region": "Central Asia",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-05T07:43:56.012002+00:00",
+      "sector": "Cross-sector",
+      "country": "Turkmenistan",
+      "lat": 39.1,
+      "lon": 59.4,
+      "direction": "Unknown",
+      "tier": "Kazakhstan mentioned",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false,
+      "triage": {
+        "included": true,
+        "kind": "reported action",
+        "score": 6,
+        "priority": "medium",
+        "reason": "Kazakhstan explicitly exposed; concrete reported development",
+        "source_role": "Publication count does not establish independent corroboration"
+      },
+      "news_group_id": "event-79d4b1ead3e71ada2c",
+      "article_count": 1,
+      "publisher_names": [
+        "business.com.tm"
+      ],
+      "publisher_count_heuristic": 1,
+      "related_sources": [
+        {
+          "title": "Kazakhstan Ratifies Protocol to Simplify Road Freight Transport With Turkmenistan - business.com.tm",
+          "source": "Archive Kazakhstan Caspian recent",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkFMdWJTbXJDRW5wd1ZXRndGZnhpRUwwak5mVE5KeGJzbEI4Wm16VmdISVBERHUtUjFyNlowUkY5VFJ5QW10djRELUt2bEVmeV9NT2NKZHhIdEc1cXVYNjJrZm90UWdOeGhNLTVlUVFvbU93NVBIWDN3endRUkRSMEl6eF9ZZkF3TS0ycnpfTW1JcEFGMGlGb09TengtQXhFOEJINnJ6b1A2eUQ5a00ySGVSOUotR00?oc=5",
+          "published": "2026-12-04T04:59:18+00:00",
+          "publisher_guess": "business.com.tm"
+        }
+      ],
+      "article_ids": [
+        "79d4b1ead3e71ada2c"
+      ],
+      "event_status": "Reported event candidate — not independently verified"
+    },
     {
       "id": "b8938e5feedd75c4a5",
       "title": "Kazakhstan ratifies digital economy partnership agreement with Kyrgyzstan and other OTS members - Economist.kg",
@@ -332,60 +576,14 @@
       },
       "news_group_id": "event-1bf7ce10affd8a2d7c",
       "situation_cluster": "hormuz-tanker-incidents",
-      "article_count": 9,
+      "article_count": 3,
       "publisher_names": [
-        "a news",
         "anadolu ajansı",
-        "mehr news agency",
         "middle east monitor",
-        "newscord",
-        "operativ media",
-        "tasnim"
+        "newscord"
       ],
-      "publisher_count_heuristic": 7,
+      "publisher_count_heuristic": 3,
       "related_sources": [
-        {
-          "title": "Iran says 3 oil tankers exploded in Strait of Hormuz after striking naval mines - Anadolu Ajansı",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1B1Mzl4T2syZGF1b0dRT25QNE5HOWJrUVpvYkxpRnVOa3IwX1FzcVJnQzBVX3hPQlpCbTRlVlJSWjJHY3VPelBmRlRoT2tlWFk0X0hSc0tOR3lRdzgyVGRQVEkteTd4VTlPa2lNbVZFZndzMXJ3YzFuRzQ5N1J0RWZLSzRBeGZiZU1qcFRzYkNuM1ItaG1iSVFzcExZYVRGOFVLMEhISnR4cmduNTBGZE9SRlV4UG01cTNLS2hoeTZXdw?oc=5",
-          "published": "2026-12-04T09:47:17+00:00",
-          "publisher_guess": "anadolu ajansı"
-        },
-        {
-          "title": "Tanker explodes after striking naval mine in Strait of Hormuz, says Iran - Anadolu Ajansı",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWxlU0RrRmZFdmxtdmR1QlI0MGp4ZXNZampQdDNtNzVpZnFkTlh3U3pUWnNPRlc4SVRLQWMzem82R3BINmFDd0RHa3Exa2J0b3pqSW1BLWZORmU3cTlsalJHbUVSQlpxNjhUMWJONjA5TXFTNXFjaDBlQVFOSkl4NXJSdG52dERaY3lpMjNBOVYyc1ZGbHMwbzZXMF9qY1VTVTVXVUZ3cGpSQQ?oc=5",
-          "published": "2026-12-03T13:42:05+00:00",
-          "publisher_guess": "anadolu ajansı"
-        },
-        {
-          "title": "Tanker explodes after striking naval mine in Strait of Hormuz, says Iran - A News",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2Z2ZFB5b01aTHlCUHpwMWRnU2hPMklidjJQVFpTZXd6elA4Z1p2VTc3emQtcmhNdjhQaTByZmF1bVNTcy1pLVQ2bWJsUEN1ZVRGc1JsMjZoN0JHSFNSQkdJZXhXRy1HcENLeHpOcnZ3ZXNOakhCdlVPZ3ZiSXlSWWRaZ1gxaEt3MURrZHVKQ2VSUkNnNmwwT2ZQRlBOLW9JcUFXWnFELW5lc2FSWFlFdTZxbms2bmV1bVVr?oc=5",
-          "published": "2026-12-03T11:05:58+00:00",
-          "publisher_guess": "a news"
-        },
-        {
-          "title": "Yet another oil tanker explodes east of Strait of Hormuz - Mehr News Agency",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXk4SzB6VFB1VGxKSW9aQkhMRE9RcWtGczNZcXkydm5GUHlwU3hBX2dSTWtwd2dEbFRvNWhEaXIzQVpNLXRiRTdXc2RvWmlqa1RfU3JiNGk1NkY5TWl5dHdnZFg2eDdrZkgybHRUak43TkpaaGZ1QU9xWU4zLWRkcjFtaUYzTTVLY3UtNmxCd0pRdnBjMGk4?oc=5",
-          "published": "2026-12-03T09:09:00+00:00",
-          "publisher_guess": "mehr news agency"
-        },
-        {
-          "title": "Third Tanker Explodes in Southern Strait of Hormuz in One Day - Tasnim",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazFmZVJ5NXAwSndzYWNZSDdkZmc5OHRYdmVpLUVvLWhQcndiZmcwUFIwem9PamZfZlRCbWppZURRaVlwZW1PWUJ5UkRTYjBZb0thamg2aFZ1ajladXFJbnBjZHdsX3dza2FLMElPZUlZZHI2VVJua3dZOVZfM0RreDlSUWtVeV9vOERMZXRHc1JXZUpEX3FBTzNFZTVhZ0RjT2ZmbWFTdlF5Ni1mNU51dERpY3rSAboBQVVfeXFMUExNcU4zdHU2M19pd1ZVTnJPR3JOalFpZWdXMDFSSGxDSWM1eVMyNkllb0xxNzk3RkxnLUNRa1BkaVVTTE1EZS1xTDBYdzV2TE9pYkNxTFNabmhZRm8ya2ViWlI3MDdzZXhRejlMQ1pMR2Iwc0NFNUxFdzRTZzZQb3hsWW5OT2dFdUZ6OWg1SmxLOUlCNW9fS2xydXFNUTZfdkVZQWRYNV9kUXpES1NpLUhZb1hRZGRhbWpn?oc=5",
-          "published": "2026-12-01T13:16:36+00:00",
-          "publisher_guess": "tasnim"
-        },
-        {
-          "title": "SEPAH: Oil tanker explodes south of Strait of Hormuz - Operativ Media",
-          "source": "Archive Kazakhstan MENA recent",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenhxcXVMaGdtZndHNWN4ckdGUnNMRHZBMURjM2hES05EMlFZdHZFUnBYMlExUFJPWXFfclhoUWhzbTR3ektXZV82ZUpMOU9YX2lNbFB3bDNqMUVFc1d2eTVmN3JsaVE3ZEl2MU9qbHVCNVMwUzJySVNxMDZ0SFJPc2UtcEt4MHpNNUFCdjhWU25WSEt4OVE?oc=5",
-          "published": "2026-12-01T11:10:00+00:00",
-          "publisher_guess": "operativ media"
-        },
         {
           "title": "Iran’s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
           "source": "Archive Hormuz Oil recent",
@@ -409,12 +607,6 @@
         }
       ],
       "article_ids": [
-        "f92c13bd847764ea75",
-        "bd09951aef8f05c68d",
-        "b8e0edb27ca2d1c9f8",
-        "e82824afc35313828e",
-        "e8ed2256e97185b60e",
-        "ad235ab3cca66a6f5d",
         "1bf7ce10affd8a2d7c",
         "8cfcd6a77f9b4e523d",
         "fdc6398ca93fee167d"
