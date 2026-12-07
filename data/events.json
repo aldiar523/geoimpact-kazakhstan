@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T20:29:45.899240+00:00",
-  "lookback_start": "2026-11-06",
-  "lookback_end": "2026-12-06",
+  "generated_at": "2026-12-07T08:07:33.603851+00:00",
+  "lookback_start": "2026-11-07",
+  "lookback_end": "2026-12-07",
   "status": "Provisional reported developments: eventness and Kazakhstan linkage screened; facts and impacts not independently verified",
   "events": [
     {
@@ -104,7 +104,7 @@
       },
       "news_group_id": "event-647c613420ad4ef3b9",
       "situation_cluster": "hormuz-tanker-incidents",
-      "article_count": 14,
+      "article_count": 15,
       "publisher_names": [
         "a news",
         "anadolu ajansı",
@@ -119,6 +119,13 @@
       ],
       "publisher_count_heuristic": 10,
       "related_sources": [
+        {
+          "title": "Iran says oil tanker exploded after hitting naval mine east of Strait of Hormuz - Anadolu Ajansı",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjQyVktlcUwtMVZ3T3FSYjVzTXhQY3l3VjhFTXZ0Q0hZeXduN211dGhMTGl2d3JDcnZpMTVOdWZOdG9vVG5lLXIxZF9QbDZ5MEFBWlRHalVKLVBGUUY3aFJNX0NkekhFLTYtVmpUQTIzdmllWjl2Ml85a0ZwR2VtU1dwSTNsRDFEUncyaGtZRDc1NDUzSkNFZFBOdW02dklBTW9DR2lVTFcxSlBRRkg4V2JGck5nTDVUUkh4RA?oc=5",
+          "published": "2026-12-06T21:39:34+00:00",
+          "publisher_guess": "anadolu ajansı"
+        },
         {
           "title": "What happened in the Strait of Hormuz? Iran says five oil tankers exploded and caught fire - Nacionale",
           "source": "Archive Hormuz Attacks Shipping recent",
@@ -219,6 +226,7 @@
         }
       ],
       "article_ids": [
+        "54ece725188cc1f9e5",
         "ae72475dccd5d1be58",
         "41abcc5e0da8a4d7d3",
         "a8077840c116051182",
@@ -518,124 +526,6 @@
       ],
       "article_ids": [
         "502e2f85f42a458e9f"
-      ],
-      "event_status": "Reported event candidate — not independently verified"
-    },
-    {
-      "id": "1bf7ce10affd8a2d7c",
-      "title": "Iran’s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSk9NTlFNdnZKaTNNMG1Za3QxelVZVzdINElXWm1NLXFaT1I3b2w1eGhLOUYyUTA4Qy1BN2ZZM1RTQWJWSmdDRlY0OG9IeURFeElLUlhQYWlJd3ljbEg0SHpEUzlMXzdLbWF6bEJvWVVLbE5BLXVjWXFOeGFPRy1kNUMzVDZzaTdjUWhyWFhkR0RhZjFVVXRjLVB3dzkzNlUyR3BqTWcyYWVocXBNYW82TmJRQk1Tb195UzBhR2NSU0Y5Q1haUTRTbjYwODZ2WW5PcWxaY2FKQmwwYnpsUGgwMGpGWUV3VVQyb1E?oc=5",
-      "summary": "Iran’s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared NewsCord",
-      "published": "2026-11-27T17:28:04+00:00",
-      "source": "Archive Hormuz Oil recent",
-      "region": "MENA",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-11-27T21:16:16.270965+00:00",
-      "sector": "Oil",
-      "country": "Strait of Hormuz",
-      "lat": 26.6,
-      "lon": 56.3,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "origin_type": "Maritime chokepoint",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false,
-      "triage": {
-        "included": true,
-        "kind": "reported action",
-        "score": 7,
-        "priority": "high",
-        "reason": "global commodity or infrastructure channel; concrete reported development",
-        "source_role": "Publication count does not establish independent corroboration"
-      },
-      "news_group_id": "event-1bf7ce10affd8a2d7c",
-      "article_count": 1,
-      "publisher_names": [
-        "newscord"
-      ],
-      "publisher_count_heuristic": 1,
-      "related_sources": [
-        {
-          "title": "Iran’s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSk9NTlFNdnZKaTNNMG1Za3QxelVZVzdINElXWm1NLXFaT1I3b2w1eGhLOUYyUTA4Qy1BN2ZZM1RTQWJWSmdDRlY0OG9IeURFeElLUlhQYWlJd3ljbEg0SHpEUzlMXzdLbWF6bEJvWVVLbE5BLXVjWXFOeGFPRy1kNUMzVDZzaTdjUWhyWFhkR0RhZjFVVXRjLVB3dzkzNlUyR3BqTWcyYWVocXBNYW82TmJRQk1Tb195UzBhR2NSU0Y5Q1haUTRTbjYwODZ2WW5PcWxaY2FKQmwwYnpsUGgwMGpGWUV3VVQyb1E?oc=5",
-          "published": "2026-11-27T17:28:04+00:00",
-          "publisher_guess": "newscord"
-        }
-      ],
-      "article_ids": [
-        "1bf7ce10affd8a2d7c"
       ],
       "event_status": "Reported event candidate — not independently verified"
     }
