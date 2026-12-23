@@ -1,9 +1,520 @@
 {
-  "generated_at": "2026-12-22T19:18:29.674467+00:00",
-  "lookback_start": "2026-11-22",
-  "lookback_end": "2026-12-22",
+  "generated_at": "2026-12-23T05:58:52.611432+00:00",
+  "lookback_start": "2026-11-23",
+  "lookback_end": "2026-12-23",
   "classification": "Screened reporting; automatic search leads are NOT verification",
   "events": [
+    {
+      "id": "44e162c425b7e930d3",
+      "title": "Kazakhstan boosts oil exports to Egypt nearly 6-fold - www.trend.az",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtZXY1cUxSQWNXN0FNbVVNY3o0Y3J2RmNqWHJ1TGJFM3lrS0JTRE5vdE02RkVSU1BlU0xwQkFZTW15dWZKR2hpWlZVQnRMcXd6VFRxWFpPYVFjQy10eEhB?oc=5",
+      "summary": "Kazakhstan boosts oil exports to Egypt nearly 6-fold www.trend.az",
+      "published": "2026-12-23T05:40:28+00:00",
+      "source": "Archive Kazakhstan Economy recent",
+      "region": "Kazakhstan",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Egypt",
+      "lat": 27,
+      "lon": 30,
+      "direction": "Unknown",
+      "tier": "Kazakhstan mentioned",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "9d3d3d46eab80c8808",
+      "title": "Solidcore Resources eyes IFC financing for Kazakhstan plant - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBET0FmWGFLU01VdUlVOXVsQmlrUWs5Y0t3QTcySHl1TEJSUGRJTWpPbjdjUXRYNTBmM0RiSkxEU042V2k0a3BkTHJiVG9UTXI2YTM1QnVMTXc1Qjdndmx2U0dfTzJWbmU3dno2TWdOaGk1N0Vp?oc=5",
+      "summary": "Solidcore Resources eyes IFC financing for Kazakhstan plant Mining.com.au",
+      "published": "2026-12-23T03:00:00+00:00",
+      "source": "Archive Kazakhstan Africa recent",
+      "region": "Africa",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Mining",
+      "country": "Kazakhstan",
+      "lat": 48,
+      "lon": 67,
+      "direction": "Unknown",
+      "tier": "Kazakhstan mentioned",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "6f5773465d8816d53d",
+      "title": "Iran says 3rd oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWlgtMkkxSXVhdFVKUzluV0JEcVRPRmFaMlNjMXYzSjRiR2sxWGpuQ2tOR2ljTEhLWFo0TlFfX051aFp5OUNWYk5QM01KZkdZLXRNTWJtNnVtdjlUejBpQk82NjBPWEZseE50ZDhwM3dZTG1Held6Yjk1TG5KdlV0RlNJN0lzQkQzd0tyR01sWVM2V255bWVMb29KOVRpcE1MSWI2ZDJCNER2STQwMEZ2Nml4ZWNCbHNienNpdUFJYUpzRHp6MkI3Z3ZYbElZLVN1cTZZMkV3?oc=5",
+      "summary": "Iran says 3rd oil tanker caught fire after striking naval mine east of Strait of Hormuz Anadolu Ajansı",
+      "published": "2026-12-22T23:53:33+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "7737ca67a515d62b9a",
+      "title": "OPEC fights to regain oil market influence after the Iran war and UAE exit - PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnVMSHlub3ZFTnhaTVRja1ZnTl92ajdSLTRfXy0zRFRVXzdNS0JjUzExYmpjd3g4eWpqNmw1UDZYbVVZdWQ5eEVJNUdocDA3OHl1alVRblljYVB6X3dEUFpUbEhiRzhjell4R0xYWmlDVVkwdy1mcFZYOVp4QzNIRS1TNGhyemxBV0JWbGJCbHQtdXpoU19MUjZ2c3VuYlBCWWxZ?oc=5",
+      "summary": "OPEC fights to regain oil market influence after the Iran war and UAE exit PrimeXBT",
+      "published": "2026-12-22T21:02:35+00:00",
+      "source": "Archive Oil Market OPEC recent",
+      "region": "Global",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Iran",
+      "lat": 32,
+      "lon": 54,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "f727738cd5096026a5",
+      "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5",
+      "summary": "OPEC Loses Its Grip on Oil Markets After Iran War Crude Oil Prices Today | OilPrice.com",
+      "published": "2026-12-22T21:00:00+00:00",
+      "source": "Archive Oil Market OPEC recent",
+      "region": "Global",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Iran",
+      "lat": 32,
+      "lon": 54,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "244f284d2d4d6e57f1",
+      "title": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5",
+      "summary": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread globaloilshock.com",
+      "published": "2026-12-22T20:30:00+00:00",
+      "source": "Archive Global Brent recent",
+      "region": "Global",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "43dcba9c4bb10f44f2",
+      "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+      "summary": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field EnergyNow.com",
+      "published": "2026-12-22T19:09:59+00:00",
+      "source": "Archive MENA Oil Output Event recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Iran",
+      "lat": 32,
+      "lon": 54,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
     {
       "id": "7384a616067f1f5bab",
       "title": "From grain to finished products: How Kazakhstan is transforming agricultural exports - El.kz",
@@ -95,6 +606,36 @@
       "human_reviewed": false
     },
     {
+      "id": "cb31b8f47ff4298d2a",
+      "title": "Kazakh President: EAEU e-commerce deal marks important step for digital economy - jiji press",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fMG5NWHYtM3ZfSW1kZ0pYX0lSNHZmNnBqS3FOakVBVVNlZ28zd2FQdk9WMXpGZElmdk0tVUIxaGJxXzlxQURsaGE4a2FJNk8yYWo1UkNEM3VVSUVIX2Q0ZXZtQlIweDJScnptUGxnZk1uWF9yekhLdzBub3ZrUQ?oc=5",
+      "summary": "Kazakh President: EAEU e-commerce deal marks important step for digital economy jiji press",
+      "published": "2026-12-22T17:13:06+00:00",
+      "source": "Archive Kazakhstan Latin America recent",
+      "region": "LATAM",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Digital",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Unknown",
+      "tier": "Kazakhstan mentioned",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
       "id": "e5d6041486a55dd813",
       "title": "Kazakhstan's Agricultural Exports Rise 32% to Over $7.3 Billion - infohub.kz",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zQk0xRTFtMjdHbFg0a19nTi1ZekdUaTRXdmRNR05yWmFOYngyakJrNk5lZFJ1NVkwLVU4RllaXzNqbklHQkZ3M1N2VDRlN0Zzb3hLRWpyOGx0QnZCOGtvVFE5c0dtRUQwcktFd25LM3o3TDJoSDNB?oc=5",
@@ -134,6 +675,36 @@
       "region": "Kazakhstan",
       "verification": "News candidate — not primary-source verified",
       "detected_at": "2026-12-22T19:18:29.674467+00:00",
+      "sector": "Trade",
+      "country": "Kazakhstan",
+      "lat": 48,
+      "lon": 67,
+      "direction": "Unknown",
+      "tier": "Kazakhstan mentioned",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "43c85ee37ddc0609f3",
+      "title": "Kazakhstan’s foreign trade turnover with EAEU states rises 7% - jiji press",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1INGJzR2FqOERFTHFyMF9Qb3E1UjRrT05ZOWhacXEydmQ2eHRYT3ptMXp3ME9wU1NUZ3V5XzBCMlc5cEgyUW5neTZHOFB1Z2NXclZteElwNy05dTg1VTAwU0dEWUdpLUxCQldkTU1ZdnAzM3VPVmJUUHJpVVo2dw?oc=5",
+      "summary": "Kazakhstan’s foreign trade turnover with EAEU states rises 7% jiji press",
+      "published": "2026-12-22T16:58:06+00:00",
+      "source": "Archive Kazakhstan Latin America recent",
+      "region": "LATAM",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
       "sector": "Trade",
       "country": "Kazakhstan",
       "lat": 48,
@@ -637,6 +1208,36 @@
       "human_reviewed": false
     },
     {
+      "id": "da18f9dcff17ea89d4",
+      "title": "US Congress tightens chip export controls, potentially hitting ASML manufacturer — Tagesschau - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWhWNmZKY3RMLXdxYU9jSTFrTmxDenNxZFhxNmFVZUswRHU1Zm1DeWRLM0JReXVNUHVfbHRvX3phM3gxNk9FSHllck9DZUVzX1N6eWZuWjVEb3kwRE9NMlAwUV9mSFZ1Uzh0N0FWcDZjczR6SUo1WmFYSnNOUU5ST3ZmdnFrQldMSU9uMlJZOEROOU9WZVZ2UGNVTEdmczhCT0FOX3NjNS16Y1dGLWFkSWN0YWJnSWF3dlNhWEZXLXpTNU1i?oc=5",
+      "summary": "US Congress tightens chip export controls, potentially hitting ASML manufacturer — Tagesschau UA.NEWS",
+      "published": "2026-12-22T13:54:15+00:00",
+      "source": "Archive US Tariff New Action recent",
+      "region": "US",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Trade",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Unknown",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Institutional change or export access may alter Kazakhstan trading conditions or supply chains",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
       "id": "77cc3ac5872cd1fd0b",
       "title": "Kazakhstan increases oil, uranium supplies to global markets via Azerbaijan - Report.az",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU3RXMHAyWmVaS3N2TS0yWFhyYUhrQXA1UGVIa19ZaTQ1dFFnMHplVmtzcWtGQXRwZzRlamJTeU1KckZtSlU0WXdneTlSaVZyeEdleWhLY1dVYUhxMHZBVnQwaE10OVVrQ2thSjdyeVRZVndPcTNKOVdJMWVjRzliaFNlZUZ4TWoyblNmZ3B3VEd6OUtNaFpZeDRwTU1wQ0RmZWJZag?oc=5",
@@ -842,6 +1443,36 @@
         }
       ],
       "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "e14408b3a3713ea0c6",
+      "title": "Digital modernization in East Kazakhstan: 314 settlements connected to internet - Todayinfo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3VxbUtmV0ZSWHhHc3ZucnFOWVNRRENvQjhHZ2Q2UTc2X0w3Nl9jTXlfOXB5U21yQmwtenYwT2ZDb21raXV5Wmc2THV3cmNzV3VuNkFKcFA1ZGdGbExXR0RkbmxXVGt3d3l3eGs2bHFFZWxpa19PYWpNMkhEWjU2a3NMWGpnVFFsSXJsWjFMX3luS3JFeVllZ1Q5MGY0dEU2VU9qaF85OHp6TWE2Y2pr?oc=5",
+      "summary": "Digital modernization in East Kazakhstan: 314 settlements connected to internet Todayinfo",
+      "published": "2026-12-22T12:27:10+00:00",
+      "source": "Archive Kazakhstan Internet recent",
+      "region": "Central Asia",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Digital",
+      "country": "Kazakhstan",
+      "lat": 48,
+      "lon": 67,
+      "direction": "Unknown",
+      "tier": "Kazakhstan mentioned",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
       "investigation_stage": "Single news candidate; primary evidence missing",
       "evidence_sources_count": 1,
       "human_reviewed": false
@@ -1267,6 +1898,96 @@
       "human_reviewed": false
     },
     {
+      "id": "660d6b3af7ff7b31cc",
+      "title": "Brent crude seen easing to US$80-US$90 a barrel in 2027 - KLSE Screener",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOelMtYmFJVHNpZW1yWXFzQi1pMDd1NWM1ci1GSjBfVFJRWGtvMWlwLU1qVmdxdGpIa1FLNU5GeXhXTkxCUHlXRUMzXzZha1FZN0luUnl2VEdLZUxyVmp5T3B0TTJtTGRaM2dXcTlic1dfZmhjc0NNODAtaGQwcW5lSTR6QklkYWxfSXYzVUNoT2lxMXF1ci0zdzZFSkt6UmwwdG8tVncyNDQ?oc=5",
+      "summary": "Brent crude seen easing to US$80-US$90 a barrel in 2027 KLSE Screener",
+      "published": "2026-12-22T10:06:05+00:00",
+      "source": "Archive Oil Market OPEC recent",
+      "region": "Global",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Corroborated reporting; primary evidence missing",
+      "evidence_sources_count": 2,
+      "human_reviewed": false
+    },
+    {
       "id": "f939ecb405858ce20a",
       "title": "Kazakhstan Links Foreign Policy to Domestic Development Through $60 Billion in Deals - The Astana Times",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGtKLW1QNnVDd0x5LXFnRU1nUVJjUjRySkVKSkhoVEYtNXdPbWtyRDFCM1FBWURlOU82YTk2bWgxQmswaURHdWNkdjFHRlFTak5Pc01KWk9veEZTZ1Y3V2p1TUplSXdKUU1uUnZMT19KRDFkSkJLaGVURGEwRnRwWHIzbkZWdjF5VUc4Wm53UjJoRzBhNExTRE5tREc1QU05LVZxNFlkQUNQM04xUVNKbWlyNzNqdHM?oc=5",
@@ -1447,6 +2168,188 @@
       "human_reviewed": false
     },
     {
+      "id": "8a9f4622b8f54eda66",
+      "title": "US Drone Shot Down As Violating Tanker Catches Fire in Strait of Hormuz - Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN29SaFQ1RmtZVWFfby1abVIwcFQ0UFIxNDl0Z3pPRnJmNjdSVHFmZklvS1VXS0Z3eHY0ZkVSeTVmQ3NfSUVFZjBreVVDM2dudjVETHFuODV6cVV3ZGotalJkalpPemZEclh1UF8zX2F4MEx3R1pOUWx6ZDk5M1NYbXdaZHhxSUhwLXZuNEd4eUg1ZXdPZWVNTDZYRk9kNE5rcnFzWlZsY2tsb1RsZks2TVVVYzBET2tlMnFUc2VLT1RLd9IBxwFBVV95cUxObnczVzJQMkppaUhoX3p4M29ucHgxcDlVc3BmdWd5cDl3d3hDNTB0cDYxZXQxVFlZdzZsUzllR25oMnAzeHFESjRlT21JRUdCYWFsNmJURncyaVVSLWtrZGhkdEhsMm1IelNHNU1EMWtudjZUOUFBZmtid2dwX1pBcUcxbkJzMDFJbkhObm9PTm5uSDRsZ1d6NGhqdWs3NWVILTU4N05IN1Zaa0l2bDJkY3NyX05wbndfSG15VlViZWJocTdqVHdZ?oc=5",
+      "summary": "US Drone Shot Down As Violating Tanker Catches Fire in Strait of Hormuz Tasnim",
+      "published": "2026-12-22T08:00:57+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "9fc75ab0bd4f95252f",
+      "title": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZElwYnN5SWcxQzF4bVVvMGoxdElGamxWT195NENndUVmRzA1ODQ2dFMzeWxEY0ppTS1neTR4ak9xWjJRNnRLdXVnZjBJQ2ZPLTlNTy1zZWJMQ1dEbDZXdkNObTJZXy1CbF9iX1hkZDZyUnVDREJNRE1WTUcwNWVLdV9CX2Q5cmpKMUdPX3hndlJlYm5ZVElnSm5sbXJYaDgwa19UaWJEdGg4bzFYalk5bFd1UXcydEtNVmFhRHRyNDlOdzg?oc=5",
+      "summary": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz Anadolu Ajansı",
+      "published": "2026-12-22T07:40:04+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
       "id": "a3b769fb90de84c022",
       "title": "Central Asian Countries and Azerbaijan Plan Cross-Border QR Payments From 2027 - The Astana Times",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemtpRWNYRVkwU1pHczF0b2w1Rzlabnl6dlZxTjZKRzl2Z0c0TGJvd1ZqMkNlZU02WEpXN1ZTMGdHdEhWRFJfVklrcXg2dGR1dXRhMXluQjBNZUstRnd1TGJPUjBQUU9NT244Y0xOM1pCWlNHN0xWVGtIUUgwakk2dDFieGFiWTRuMkZFaFdIZDZNaEFCb0lhOUk3VC1TXzQ0VndxSUc0VlpzbDdTMHdrSA?oc=5",
@@ -1526,6 +2429,36 @@
       "probability": "Unassessed",
       "severity": null,
       "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "13980c283df7bbb253",
+      "title": "EU tightens net on Russian tankers as shadow fleet sanctions reach 735 vessels - Cyprus Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazVmVEpsN2FDLVM2d3pEUGlIMDRmTHM0RW1USjE5TlNramNzZUh3ZTNldFZGLWRBMGZtVnZiNGZDTWgzQnRoejRWWGdNaTVDY3RQU3VBQ09PZXVoMzNnTktfVUNhUGtZLVVCMTFOYnhWWmk1ZmtSc2NldEtoNk5qcWJUWl81NnRlUVZnU3lNWGpub1d0RUR2SnlDSmZJeEhiRXRJLXFtZXFad1NGN1Y2N09EblNPVVgw?oc=5",
+      "summary": "EU tightens net on Russian tankers as shadow fleet sanctions reach 735 vessels Cyprus Mail",
+      "published": "2026-12-22T06:14:00+00:00",
+      "source": "Archive Russia Oil Sanction Event recent",
+      "region": "Russia/Eurasia",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Trade",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Potential negative",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Institutional change or export access may alter Kazakhstan trading conditions or supply chains",
       "event_type": "Asset or policy investigation",
       "overall_effect": "unknown",
       "scenario": false,
@@ -2830,6 +3763,97 @@
         }
       ],
       "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "77e17cb09dca8beb42",
+      "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+      "summary": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-21T17:20:24+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
       "investigation_stage": "Single news candidate; primary evidence missing",
       "evidence_sources_count": 1,
       "human_reviewed": false
@@ -4161,6 +5185,97 @@
       "human_reviewed": false
     },
     {
+      "id": "955d24833e8179efd9",
+      "title": "Iran tightens restrictions in Hormuz to break US blockade, IRGC adviser says - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DRE96Q1lEakJCaGxVOG1XNzIzZmo0el9nekNReGxOdUdhMHRISlNQNXRjSEZMMEhEZ1BXSFpWR2RFRTVOcklsc0cxVktqNUdySnc?oc=5",
+      "summary": "Iran tightens restrictions in Hormuz to break US blockade, IRGC adviser says Iran International",
+      "published": "2026-12-21T07:10:05+00:00",
+      "source": "Archive US Tariff New Action recent",
+      "region": "US",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Global oil supply/price or export-transit channel may change Kazakhstan oil receipts and import costs",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
       "id": "6b96675aa80511d17f",
       "title": "Kazakhstan Seeks Stronger Investment and Industrial Ties With China's Fujian Province - Caspian Post",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMUlkenNydkRvWUxMeU1qQW1pSnhfalFhZXFJVnRiX1RhVlU0UGp3S2JlU0VfNGhaWDdkelVGd3BsdTBmSUV4NUZxV1o5QkF3Qzhualk1Y0p2VzlKZXlzZDlIa3kyaXlzVDVyRkd0V28zcEdEOW9HcnltYjJOSXhSVlkxX0dnNWxrTGZQMmtiOFlvWlRJajdYbTBXajFmRWdEeEVBdzRLN3cwR09xTXJDZEpQQ1AtOG1KV2dlRw?oc=5",
@@ -4210,6 +5325,97 @@
       "probability": "Unassessed",
       "severity": null,
       "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "e85c236ae917144843",
+      "title": "Two vessels hit by unknown projectiles in Strait of Hormuz, causing fires - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5",
+      "summary": "Two vessels hit by unknown projectiles in Strait of Hormuz, causing fires The Jerusalem Post",
+      "published": "2026-12-21T06:34:14+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Global oil supply/price or export-transit channel may change Kazakhstan oil receipts and import costs",
       "event_type": "Oil / systemic market exposure",
       "overall_effect": "mixed",
       "scenario": true,
@@ -4864,6 +6070,97 @@
       "region": "MENA",
       "verification": "News candidate — not primary-source verified",
       "detected_at": "2026-12-22T06:42:53.728679+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Global oil supply/price or export-transit channel may change Kazakhstan oil receipts and import costs",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "550fb5a00ff673fec1",
+      "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz - gCaptain",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVQ4WGRCMWVIUlJBc0VGS3VYbzBPQk5uSy1NOTBMRnY5bHBZWlpzYlZ5ZzR1WFNLMm9fTDc2ekFZUjVzblFHd3JIdjFlN1VGODM0azF2SjdPSkdJOEdUXzlwY0Fac2E3VTdWMWFUeTdRMzhuM0tVWnZFWVVXZWFEZw?oc=5",
+      "summary": "Two Vessels Struck By Projectiles In Strait Of Hormuz gCaptain",
+      "published": "2026-12-21T03:03:56+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
       "sector": "Oil",
       "country": "Strait of Hormuz",
       "lat": 26.6,
@@ -6021,6 +7318,36 @@
       "probability": "Unassessed",
       "severity": null,
       "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "e7f054f11a42497d93",
+      "title": "New Zealand bringing new law to impose tough sanctions against Russia - Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclRBM0ZEMzBWWGl0SEdOT3lxanU2dm1nNlJXNzhXYXJpb1BMMXctRlpKZmZGNTUtSzZub2JFRnBFU2ZrR2NRcUF4YzlXaVZ0TTlXUHBQZGc1XzRRb0JwNWNJUExRbkZDR3JZdExFNDN4UGxuUE90Q1BFVGdwMzE2RlgxV1Fob3FtbFEydjZWVGFXRFRocmZTRF9yRzFnU3I0blV4ZEoySnR0eGxs?oc=5",
+      "summary": "New Zealand bringing new law to impose tough sanctions against Russia Yeni Safak English",
+      "published": "2026-12-20T20:05:37+00:00",
+      "source": "Google News Eurasia",
+      "region": "Russia/Eurasia",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Trade",
+      "country": "Russia",
+      "lat": 61,
+      "lon": 105,
+      "direction": "Potential negative",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Institutional change or export access may alter Kazakhstan trading conditions or supply chains",
       "event_type": "Asset or policy investigation",
       "overall_effect": "unknown",
       "scenario": false,
@@ -8149,6 +9476,97 @@
       "region": "MENA",
       "verification": "News candidate — not primary-source verified",
       "detected_at": "2026-12-20T04:58:08.031707+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "331b11122ca27c7372",
+      "title": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDktVkdDS3VWOHJ5aWdhWERMQzhpWS1tVHNsdDBfU2p0WmVRUVVvWGJrUnk4TlBhY0VQeWlsMWVnbnJUckFYR3h5anJvMHdNaTliYkx5Y19pUDBESWtQdHJvc3ZFWWE5RVIwMlRmWGFIZkFGVy1yX3ZZUzFhM1F3Z28yRXlBRzlIekpEWERnYlZVVEd2ZjFqblMtYWsxX285NjRtdFZxZDV4SVVrLTdRdG1jUzRTYTl4?oc=5",
+      "summary": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran Anadolu Ajansı",
+      "published": "2026-12-19T17:15:32+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
       "sector": "Oil",
       "country": "Strait of Hormuz",
       "lat": 26.6,
@@ -11448,6 +12866,36 @@
       "probability": "Unassessed",
       "severity": null,
       "reason": "Kazakhstan explicitly mentioned",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "80f63f9d9e6dedbec0",
+      "title": "Tanker captains sanctioned for involvement in high-risk shipments - The Barents Observer",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjlCUEJDWVEtdkpfTDBjTU9QOUItQUV5VVZYel80YTg1RjdkUEw3MWk0LW5lak9tT3dzSW8zSzBZeGlxdDBlbUg2cF9nX2xkcHEwWnVUUTZHS21LN3N5QTNSZTZ4YkhQRnUtZTBWemFZQ3psU3RheDd2ZW5VaTE4N0ZLMDZNdFBIX1NlTk40VEF5MzN3SXcwNnUwenpPYWlUN1lJaW9DMkpsTDNtdWd1aw?oc=5",
+      "summary": "Tanker captains sanctioned for involvement in high-risk shipments The Barents Observer",
+      "published": "2026-12-18T14:58:55+00:00",
+      "source": "Google News Eurasia",
+      "region": "Russia/Eurasia",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Trade",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Potential negative",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Institutional change or export access may alter Kazakhstan trading conditions or supply chains",
       "event_type": "Asset or policy investigation",
       "overall_effect": "unknown",
       "scenario": false,
@@ -17075,6 +18523,97 @@
       "human_reviewed": false
     },
     {
+      "id": "03ca89f448167470f2",
+      "title": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjVFZG5BamtPLWNyOXBHbXprbTE2bV80NlNJUWxjd3lFOE5UMkNMRDNJNVEwUDlBZWlMaHd5aVFwTTNoM01lSjgzNWtYM3Z6S0lOYThtR2dBTjZ6Y1g1Zi1Qd2VDRUNURk5abG94ck5nM2d0VnJUUUpQRXFSa0FBdkdsS21SMkpmYWFaYmptSFdoNjk4TlZxX2E1UVpNVjhGLXd3eGxPeGh1NkpGTjRTZTNiZGhYZw?oc=5",
+      "summary": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On Bloomberg.com",
+      "published": "2026-12-17T10:03:18+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Trade",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Institutional change or export access may alter Kazakhstan trading conditions or supply chains",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
       "id": "491d9d9847494e6d43",
       "title": "Iran’s Revolutionary Guards Threaten Shipping in Strait of Hormuz as Domestic Crisis Deepens - Jerusalem Center for Security and Foreign Affairs",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTnlsN2diODFlVEZkWWQ5T05scWMtYjNZZTdpRHctaUg5b1BhdXJIOEgybmVCazg0emVyeGdGamV3ai1IQlZlLW5GX0N4dkh6OWRYVUdaeWlpLTJnT0cydlc3VlZUOTR2NUw3b2dlZ25kakhCZnFLazRTWGRwM1hfZzFFM2E4amV4MEpSZGlXTm1QcTVTdHhPZGZ0QzRuYWJ3Q1RPTDRKcnQ0SjBoa2c?oc=5",
@@ -17658,6 +19197,97 @@
       "region": "MENA",
       "verification": "News candidate — not primary-source verified",
       "detected_at": "2026-12-19T17:02:44.666768+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "5b3ab0d58933066aa2",
+      "title": "Strait of Hormuz ship transits: - globaloilshock.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41TUZZTkpYYXhsckZLS0hRS3Z4dC03Zk5US0JxN3J2UXdGX3hoOWNNNTBEQjlSWF9jUThURTdjYXNUakZGNkF2R3R4NHZGeHJacFpZVmlnMTRiYkstT1V1QnlmcFhBSHd2ZkdTZHFGb1IwWl9C?oc=5",
+      "summary": "Strait of Hormuz ship transits: globaloilshock.com",
+      "published": "2026-12-17T08:00:00+00:00",
+      "source": "Archive Red Sea Actual Blockage recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
       "sector": "Oil",
       "country": "Strait of Hormuz",
       "lat": 26.6,
@@ -19077,6 +20707,96 @@
       "region": "Global",
       "verification": "News candidate — not primary-source verified",
       "detected_at": "2026-12-17T17:55:09.704498+00:00",
+      "sector": "Oil",
+      "country": "Saudi Arabia",
+      "lat": 24,
+      "lon": 45,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "2390360382bffa098a",
+      "title": "Saudi Arabia ties new OPEC+ quotas to secure oil exports - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWZLWnFuUU9UUnpETUtFMDIyVVBQeUtPVVNsOU5LazVKYXV4bVlKMGNKSmdPdnZwMEJBMkpHOTViYU5nVENLT2VzSGducWhVVHg2b2FrV2JleGZXdkRzZUplaXpEaXFVZ3JKN04wTlRLQkVpY2ZqT3dWdFE4aFVrWWotajE?oc=5",
+      "summary": "Saudi Arabia ties new OPEC+ quotas to secure oil exports energynews.pro",
+      "published": "2026-12-16T18:32:01+00:00",
+      "source": "Archive Oil Market OPEC recent",
+      "region": "Global",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
       "sector": "Oil",
       "country": "Saudi Arabia",
       "lat": 24,
@@ -24939,6 +26659,96 @@
       "human_reviewed": false
     },
     {
+      "id": "6f1e68c977412517ae",
+      "title": "OPEC says meeting future oil demand will require $17.7tn investment by 2050 - Arab News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamdpLUNNQXlXSFVQU2hLRHFMMC1oeG1WM3lRcklSSnBrM3I5YUpFMkVOenVURXVFZlZyUXFVNmNzX2pJcjJiWnYxZThuYkQyRzZNT2Y0T2RjRXV1OVFuMzdSdHhmbXRIaDF4R0lnTnpDMGN6OEM1Vi1QTTJIN2tBT005eXJTVlBOY1FUWkVPSEo5TkxuaXdhVFJfU3I5YnZEYjdwNUNzNkM1eHEzNTV4d1VwYw?oc=5",
+      "summary": "OPEC says meeting future oil demand will require $17.7tn investment by 2050 Arab News",
+      "published": "2026-12-15T12:49:27+00:00",
+      "source": "Archive Oil Market OPEC recent",
+      "region": "Global",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Oil",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
       "id": "ea2e525560f3befe72",
       "title": "Kazatomprom signs uranium supply deal with Kairos Power at G20 - Mining.com.au",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU9RMDFiYlpEQUplY3VjekM3dk1NbmxwbnlESV9MN040SzV2bkdRNHlFckJ0amRWekRBaHJXTERqQ1FKTXZFRVkzTWswaTMzS1NYUHZIczV1S0dkQVJUZGVSSDhaM2NsOGpqc19oNXBMS2loTXhYaGV0R29sVXktaVRXYUFpTlc2OVR0TDBB?oc=5",
@@ -30397,6 +32207,36 @@
       "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
       "investigation_stage": "Single news candidate; primary evidence missing",
       "evidence_sources_count": 1,
+      "human_reviewed": false
+    },
+    {
+      "id": "7b8a648af5822121bb",
+      "title": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package - Newsday",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWks2Q0lILUpBMEdEdU9TTVpJM3JHREphbzZ2dEIydTJLcVV5bDV5VUFjR2V3N1lIaUUtOUZRTHBaVzZZTXc2Sjl3QkdweklpLVdBc1haZTY5ZXEzWG9pWE9NVi01Z2NfUU1wNkxXdG1qelNwN01pRXU4TE1aYTgzWUl4M2lieG9aNlA0OTZfMFpaNHVfQVVR?oc=5",
+      "summary": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package Newsday",
+      "published": "2026-12-14T16:03:05+00:00",
+      "source": "Archive Russia Kazakhstan Migration Decision recent",
+      "region": "Russia/Eurasia",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-23T05:58:52.611432+00:00",
+      "sector": "Trade",
+      "country": "Unknown",
+      "lat": null,
+      "lon": null,
+      "direction": "Potential negative",
+      "tier": "External shock watch",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Institutional change or export access may alter Kazakhstan trading conditions or supply chains",
+      "event_type": "Asset or policy investigation",
+      "overall_effect": "unknown",
+      "scenario": false,
+      "impact_channels": [],
+      "market_evidence": [],
+      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
+      "investigation_stage": "Corroborated reporting; primary evidence missing",
+      "evidence_sources_count": 3,
       "human_reviewed": false
     },
     {
@@ -40253,8 +42093,8 @@
       "impact_channels": [],
       "market_evidence": [],
       "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Corroborated reporting; primary evidence missing",
-      "evidence_sources_count": 2,
+      "investigation_stage": "Single news candidate; primary evidence missing",
+      "evidence_sources_count": 1,
       "human_reviewed": false
     },
     {
@@ -45984,1482 +47824,7 @@
       "investigation_stage": "Single news candidate; primary evidence missing",
       "evidence_sources_count": 1,
       "human_reviewed": false
-    },
-    {
-      "id": "46fedfd9dad6278168",
-      "title": "Quinoa Prices & Trade in Kazakhstan — Market Overview 2026 - Tridge",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iR250b0RuY092OHRYbllJZzhTaElXZlRuZ2wwSVVVZnpuRm9iNU5SWFh1RmtFTnBKQzBmLWNFQUxaTHQyM1pRLVBvYkQzN1djZV9KVjlvYUdHS05M?oc=5",
-      "summary": "Quinoa Prices & Trade in Kazakhstan — Market Overview 2026 Tridge",
-      "published": "2026-12-11T08:00:00+00:00",
-      "source": "Archive Kazakhstan Africa recent",
-      "region": "Africa",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-15T10:04:01.310753+00:00",
-      "sector": "Trade",
-      "country": "Kazakhstan",
-      "lat": 48,
-      "lon": 67,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Corroborated reporting; primary evidence missing",
-      "evidence_sources_count": 2,
-      "human_reviewed": false
-    },
-    {
-      "id": "247710a68acbac66ab",
-      "title": "OPEC vs OPEC+: What the Oil Cartel Is and Does | GOS - globaloilshock.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOTmM1R1Z5Y1FyNi04Sld5Tm1jSU5wNzU3TkhNZXljejdOc1I0NzlHLWFibjZkbUgtRVZreEU3aTNsbHpQRnpxcy01aXktdkFHSXZXNjE5dw?oc=5",
-      "summary": "OPEC vs OPEC+: What the Oil Cartel Is and Does | GOS globaloilshock.com",
-      "published": "2026-12-11T08:00:00+00:00",
-      "source": "Archive Kazakhstan MENA recent",
-      "region": "MENA",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-20T17:19:45.745790+00:00",
-      "sector": "Oil",
-      "country": "Unknown",
-      "lat": null,
-      "lon": null,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "732ff016b057e5adbe",
-      "title": "Kazakhstan–China rail freight rises to 35.2 million tons - jiji press",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MQUNRZmJYYThPdkdJTFBXNWJoMTBxZERDeUhCcXpsRFRTd0RJTTBlV3VUNExiRjVXVHBXNnZ5bjJsem9MWFYzSndkOVlhWWlnR2lYVktqdzZzQklCVnMyWTZPUFJ3ZURpaFV1aElLZHJzcGRiOE0yQ1lqbVNXUQ?oc=5",
-      "summary": "Kazakhstan–China rail freight rises to 35.2 million tons jiji press",
-      "published": "2026-12-11T08:00:00+00:00",
-      "source": "Archive Kazakhstan China recent",
-      "region": "China",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-22T06:42:53.728679+00:00",
-      "sector": "Transport",
-      "country": "China",
-      "lat": 35,
-      "lon": 104,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Corroborated reporting; primary evidence missing",
-      "evidence_sources_count": 2,
-      "human_reviewed": false
-    },
-    {
-      "id": "14a5aeafcf94107527",
-      "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY2h0U3Voc2xqZVJReHFZenJadHVUaXJDTTM5Q0dOeUNMV2kzV0huNzlkNVRkSUNOd1l5WTJoeHdWa3gzaDJXcGdQc0pScTVBY01lam5kRVc3UjlMN2tjbXVkZkYwaGsyU3RMXzdwa2wxWUlWZk1HWnB3UjV1TDFjN0tGcmxWcHZtdThQMk1lTTQ1a3NCY3VJTW8wd0taMTFEaU5GRkFBU3J3N1pwOUUw0gG0AUFVX3lxTE9MY29DUjBYWlcydnJkclZpRG5TaDdJa1AyM0hpY050WlJ0WExZZGhkWkxVS2FnalA0dkpKbUJZc1ZhMnJqVEdqTTJpT0s3YXlTSVItMGR5cnloN1lhWUlVV0FrTHBVY1dDV2dEaXBVLV9KYUZfT2hLazhFWDBiTHVMS182MVRTaEY0ZGN4bmNfc1ZXLVJuNkkxOEtPMnZudmQ1R1dRekMzalA4UWZxazUya3ZnWQ?oc=5",
-      "summary": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says Crude Oil Prices Today | OilPrice.com",
-      "published": "2026-12-11T08:00:00+00:00",
-      "source": "Archive Oil Market OPEC recent",
-      "region": "Global",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-22T06:42:53.728679+00:00",
-      "sector": "Oil",
-      "country": "China",
-      "lat": 35,
-      "lon": 104,
-      "direction": "Unknown",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "760dee0116310f06df",
-      "title": "Kazakhstan’s economy grows 4.7% in 11 months as factories offset falling oil output - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb29pVDR1Y2ZwOVVtdEM2a3ZOdFhlUnpBaWN1bmMwU3ZJR1pxZUNHVkxJdXdHMDlfUUlUTS1meFJBZFpwbUxzMTNnZjRkUWJjVXVobDBRVHpiNHdSRE1RTVM5X01jeDhYVmJlZDdrQlZMYllPTDJKYmpqVldtSGlySGNsNTZXRzFSYklkX05SVTYzNEotSG9mQUFZSEJIRWt3bWxrVHlpSEtEampkMG1n?oc=5",
-      "summary": "Kazakhstan’s economy grows 4.7% in 11 months as factories offset falling oil output IntelliNews",
-      "published": "2026-12-11T07:47:45+00:00",
-      "source": "Archive Kazakhstan Oil recent",
-      "region": "Kazakhstan",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Oil",
-      "country": "Kazakhstan",
-      "lat": 48,
-      "lon": 67,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "14d4c4020798ba381c",
-      "title": "Kazakhstan and Qatar explore dairy industry investment opportunities - jiji press",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjMnhTN3FNSk53V3A2aF9oMk5uZXlMUzVkdWZDbEpNUzAzb0VXNnVoTVhkQ29wN09qSDRYaVQ2R1ZodGVRaWxoZWhTdUJtSXgxd2RIa2gyZkZHRHpQbHVvWE5LUFRFTlZpVm5abXg2Y3ZRdlRmNlk3Zy1QSHJBUQ?oc=5",
-      "summary": "Kazakhstan and Qatar explore dairy industry investment opportunities jiji press",
-      "published": "2026-12-11T07:41:41+00:00",
-      "source": "Archive Kazakhstan US recent",
-      "region": "US",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Finance",
-      "country": "Qatar",
-      "lat": 25.3,
-      "lon": 51.2,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "8b14e8f8d565d9eba6",
-      "title": "Kazakhstan’s Digital Government Is Getting Smarter. Is It Getting More Human? - The Astana Times",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXJFcFRUSktSTC1KMGEwVEpzY2t2akxmYWw2UzBXTmxTM0RraGN3d0tBeF83YWR4cWs5cl9Xc0ZvSGZ6MlRrOG9zZHRCYVN3bTlHQVlYaEhZRm9wc3I4NThzTmJHSWszZ2R6UmdBMWc3QUN1RmswUHcwVWkxYXZ1cVBQcjM5eGZsUjBCOU5DRjZXYXkxcVpOelRQUVpNSFRDM01KOHZYY1lLREE?oc=5",
-      "summary": "Kazakhstan’s Digital Government Is Getting Smarter. Is It Getting More Human? The Astana Times",
-      "published": "2026-12-11T07:22:21+00:00",
-      "source": "Google News Central Asia",
-      "region": "Central Asia",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Digital",
-      "country": "Kazakhstan",
-      "lat": 48,
-      "lon": 67,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "ae86a7d3090c3e1672",
-      "title": "Hormuz disruption threatens to raise India’s food import costs as freight, fuel prices climb - BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeEliUm5OYVpGbjNwdUs1VHBYQUVDWndqaXVVZFFUZGt4bVUxLVdqYnNwX1FUWjR0TTI5RHlWR2xSVm1WaEpoN0txemYwMzJ5NzdGZHNnZTV1bndmeENnZ09BbjdWaGNwRzE1SDFyTC1BTjk3MzZjMU1ZaklUVXVmaTB6RHJqcmpibG1XaXhqV081NkFRUGpHSDJaNHpoSzFFX3lFdmhBSk1IYndaaTRja3RWdU1mNXliQXZ6THJoZmxBRWdjTWNmUWQ3ZUJCR1RjZlpvUjg5bndJZFVPczNuRWxWYTRnMGNUYnFXdVF2Z1k4Y2FyYkc4NtIB_wFBVV95cUxNYU5vSk82OEROT1VlOUJpck5LcURFaF9ielZsdjhtSEJieG9IT3FfRENuckR5V2hjbUZkTTRUWmJlNEotOXExY0N2ejh5T252a0pKZTdROGlOd181MnAwNEI3NnhyTFFVcFJZdjZaSTg3VWtCUTg0WXZ6VGgwT3g1UzU2c19TdTFjT0VBREVrT3hFYVZ1d04zbFJ2SE1la1dTT3Z3VWYyV3R0LVZLdDg2WkdyTUUzRzdrX3p0NDhQRGxHdVpQTVl1ZHo3Y2o4WDJpMFFCelB2cG5nM2pmTUc0N2FfSHpoOEx6aUd5NmdrcENtUzBGVzVVLTJaX3BiVG8?oc=5",
-      "summary": "Hormuz disruption threatens to raise India’s food import costs as freight, fuel prices climb BusinessLine",
-      "published": "2026-12-11T07:13:35+00:00",
-      "source": "Archive Global Freight Cost Spike recent",
-      "region": "Global",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Oil",
-      "country": "Strait of Hormuz",
-      "lat": 26.6,
-      "lon": 56.3,
-      "direction": "Mixed",
-      "tier": "External shock watch",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Global oil supply/price or export-transit channel may change Kazakhstan oil receipts and import costs",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "origin_type": "Maritime chokepoint",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "e9f7d6a160e079f667",
-      "title": "Kazakhstan and Uzbekistan sign memorandum on use of transboundary water - 24.KG",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTQwZTFycFdacGFsZnpWcVlwM29JeERDZlRqb0lSaUVfb2c2M0QxOGZKWDNKcVM5bEtsVndrVWJlZVltdEdIREw2YjdFYmtaWlVuN3JUVVg4SF9PWlRURnlCd3hsbnJqc3c2S04yQW1UZ2xidGRHSlNtOEF2NnFjWmVwYktwN1hJVmI1bUh1bzVCOWxrYV9PbXE5Y3E?oc=5",
-      "summary": "Kazakhstan and Uzbekistan sign memorandum on use of transboundary water 24.KG",
-      "published": "2026-12-11T07:01:01+00:00",
-      "source": "Archive Kazakhstan Central Asia recent",
-      "region": "Central Asia",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-13T04:24:26.024223+00:00",
-      "sector": "Water",
-      "country": "Uzbekistan",
-      "lat": 41,
-      "lon": 64,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "8ccef7f7bf6f2459ab",
-      "title": "Oil Tanker Catches Fire in Eastern Strait of Hormuz - WANA News Agency",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40YmtJX0pDbnBmLWtlTHpCT2RILXhFRXNoZl8tRUNTd2RaSGlYN1U0SkIyZUZtbnNJekJpVFlYM3dNZ25ZMS1BengxSUdRcVJtYzFuZ21Bb1JiVE53OU15OXJhYlVEeW9fS1NyUjFQQkZ6TG9aeVBJLTgzWkhiZw?oc=5",
-      "summary": "Oil Tanker Catches Fire in Eastern Strait of Hormuz WANA News Agency",
-      "published": "2026-12-11T06:59:53+00:00",
-      "source": "Archive Hormuz Oil recent",
-      "region": "MENA",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Oil",
-      "country": "Strait of Hormuz",
-      "lat": 26.6,
-      "lon": 56.3,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "origin_type": "Maritime chokepoint",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "d2b480c4733a2cee4c",
-      "title": "Kazakhstan increases grain exports by 8% y/y in 11M26 - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVIVlRkSVZIQmRPZ1RXcXlLM0FHY0ZzNjdJV2t4VGJGYTNvY2swaHBBaXZYSHZjZW1IOVJDNFh3YlFITy02Qk0wR2IwVzJGLUE5eC1VeGxST0MzYUhUdFJPd2c5RUtZa3l4ckpyVG5WTDZqdl9CZS1SaVJ4THZCbks5cmp2UTlh?oc=5",
-      "summary": "Kazakhstan increases grain exports by 8% y/y in 11M26 IntelliNews",
-      "published": "2026-12-11T06:38:21+00:00",
-      "source": "Archive Kazakhstan Economy recent",
-      "region": "Kazakhstan",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Food",
-      "country": "Kazakhstan",
-      "lat": 48,
-      "lon": 67,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "1e94f85902f4b997fa",
-      "title": "Kazakhstan to increase rail freight traffic to Belarus via Russia - Kazakhstan Today",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0JfT3RBZDg5V1NFTE5wOHM1RlV1N0xMaERqY24zRWhxU2hpLXRxem9qMFJRczQ3cElkUHp4TTlnZGhFWU9KVzNkeGJabjFEcmxjZ3B1cGNRY0oxT0tPbWgxZmpMS0tXMjNxY0ltU1pTbHZERnRfX1hxRzN4SzRDWUVlY1luc01ETlZudjF0UWxCSklNYWlNOU83WlR1anVXeGc?oc=5",
-      "summary": "Kazakhstan to increase rail freight traffic to Belarus via Russia Kazakhstan Today",
-      "published": "2026-12-11T05:57:36+00:00",
-      "source": "Archive Kazakhstan ASEAN recent",
-      "region": "ASEAN",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-22T06:42:53.728679+00:00",
-      "sector": "Transport",
-      "country": "Russia",
-      "lat": 61,
-      "lon": 105,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "875fa50d50a5b4eef6",
-      "title": "EBRD Urges Kazakhstan to Strengthen Capital Markets and Fiscal Discipline Amid Investment Needs - The Astana Times",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMGJQMTN2azA0NFVNajRDU3pWeUJPdVV2NTF1YWdBQW5nOUZnb1ZaQjhpQ01HZi1ERXBUUHdEdXg1cTlQUi1RLUhlT1ZzVGsyZlJmS18zTEoxbDlDVWd0MXR1aGh5ZlQ3RVZwcVJZOW9CZEZlMUtqS2VNRW95bmdZMWVhbUJXbjlsS2hadEJLTklLRVU0dzQ0UHdyTUxiSzc0ZFIxaTZjRUhQVkpmSzBTX2NoM2ZHZTFvWWZHWHcwNnE5RjBzLVc4?oc=5",
-      "summary": "EBRD Urges Kazakhstan to Strengthen Capital Markets and Fiscal Discipline Amid Investment Needs The Astana Times",
-      "published": "2026-12-11T05:07:41+00:00",
-      "source": "Google News Central Asia",
-      "region": "Central Asia",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-11T05:51:50.524770+00:00",
-      "sector": "Finance",
-      "country": "Kazakhstan",
-      "lat": 48,
-      "lon": 67,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "411b689ae2389824e6",
-      "title": "Kazakhstan ships 383,500 tonnes of crude oil to Poland - Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wQUNLbUJaZ0tsZkpRdDNpYWxURVFZZWt5UEs5b29Wek93Q2dKMmhGT09zTUZLaGxRZWhtdGhVZ2NmUThzQnpzYWJLRGFRODByT19qdVdsX0FXUjZFV040?oc=5",
-      "summary": "Kazakhstan ships 383,500 tonnes of crude oil to Poland Trend News Agency",
-      "published": "2026-12-11T04:46:37+00:00",
-      "source": "Archive Kazakhstan Economy recent",
-      "region": "Kazakhstan",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-11T05:51:50.524770+00:00",
-      "sector": "Oil",
-      "country": "Poland",
-      "lat": 52,
-      "lon": 19,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "b767aeae62c7f55365",
-      "title": "Kazakhstan’s Role in Securing Global Uranium Supply Highlighted in POWER Magazine Article - The Astana Times",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVRFbEg3WUN0X2lZSmhveVpwUVMzeUV1dHFvbFlGN3Biel9TYVd4ZVNib25PbEpyZTJPZkxwVmhpNHhBb2hETnRLQ05qLW94Wjhrc3NSUXltaFNteVJ2bGcydTFTbTdYTm9CWVdhaHZCa1o3SmlmaGNXSmtXaktkT18tOGhITnVlaTlrLXF4Y0FnZ1B2YUwyNnBJMVJYY1dVeDFEY0FCUU51NmxKSDlrb3kzb2R6a2lHbG1BRUhB?oc=5",
-      "summary": "Kazakhstan’s Role in Securing Global Uranium Supply Highlighted in POWER Magazine Article The Astana Times",
-      "published": "2026-12-11T04:42:11+00:00",
-      "source": "Google News Central Asia",
-      "region": "Central Asia",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Mining",
-      "country": "Kazakhstan",
-      "lat": 48,
-      "lon": 67,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "459eaf7d7ecb7d1ff3",
-      "title": "Brent Crude Falls 3.93% Despite Tanker Attacks - News Karnataka",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1A3ZWdWSWN4UjMyaEJRYnh2S1FJQlA4SlFKYzZjMVE3bzJqRnlOcjhidUVQNlFHUWh6ZUR2TmVoMUtGbk5EYmRCWDM0VTQ3MVRrcHFOUF92QTNiNEl2a0JoRlpRTzBnVVdnOHVnR2tXWlU4bEZMQ19DTDN6UWpXQTlndFJEclRCendjM2t5bUp5LVFm?oc=5",
-      "summary": "Brent Crude Falls 3.93% Despite Tanker Attacks News Karnataka",
-      "published": "2026-12-11T03:32:13+00:00",
-      "source": "Archive Global Brent recent",
-      "region": "Global",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-11T05:51:50.524770+00:00",
-      "sector": "Oil",
-      "country": "Unknown",
-      "lat": null,
-      "lon": null,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "negative",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event contributes to a sustained reduction in Kazakhstan's realized crude export price",
-          "mechanism": "Lower realized oil prices may reduce producers' export receipts and petroleum-related fiscal proceeds, depending on volumes, taxation and price differentials.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "positive",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event contributes to a sustained reduction in Kazakhstan's realized crude export price",
-          "mechanism": "Lower global oil prices may reduce some import, transport and energy-input costs, depending on fuel pricing, FX and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "565d8334137d400590",
-      "title": "Kazakhstan and Italy Review Cooperation on Infrastructure, Raw Materials and Trade - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUFyZkdOTm1WbTlXR2VJOG0zLUgySWRhY2J4cjhQRUZOSVFreHZvQWdWd0RtVHVFbERBMGtpc3lfcVNzQlp5WkxuVVBSUjRkWTZLUHdRUW5DUGhZWnBtM2lTVnhsYXc3YURtRnVwNV8tTjhNUmhQUnQ4MlBpUmFaUHI0Zy1mWlNvNlBZWA?oc=5",
-      "summary": "Kazakhstan and Italy Review Cooperation on Infrastructure, Raw Materials and Trade Wisevoter",
-      "published": "2026-12-11T03:31:00+00:00",
-      "source": "Archive Kazakhstan China recent",
-      "region": "China",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-11T05:51:50.524770+00:00",
-      "sector": "Trade",
-      "country": "Italy",
-      "lat": 42.5,
-      "lon": 12.5,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "b4b2cc75737543c85d",
-      "title": "Sociological studies “On the religious situation in the Republic of Kazakhstan” and “Assessment of state policy in the religious sphere by the population of Kazakhstan”. - GOV.KZ",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BZmxNeEZ5LTJFakpYU1E0Y2w3LXVDY3NCOFYxSnUxS0xvSk5iejJhekVlLTJmZEhPMU9iU2pZcXhNSi15dUFNamFfZWFlZFQzeFRoNTlzYlJobUYtRG9sWGJZRWtSQmhMendMUTF4dGNYWnRkQXNQUGNwcw?oc=5",
-      "summary": "Sociological studies “On the religious situation in the Republic of Kazakhstan” and “Assessment of state policy in the religious sphere by the population of Kazakhstan”. GOV.KZ",
-      "published": "2026-12-11T03:30:26+00:00",
-      "source": "Archive Kazakhstan Internet recent",
-      "region": "Central Asia",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-19T17:02:44.666768+00:00",
-      "sector": "Cross-sector",
-      "country": "Kazakhstan",
-      "lat": 48,
-      "lon": 67,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "e7cc38691ae37091c8",
-      "title": "Oil Price Today (December 11): Brent crude falls below $89 despite attack threats. What’s behind the dip? - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPblFUWGk3WVdDd3FDM2lFWXpzcDV5dXU0bEVlcExxN3lQX3E5QXBaNmE3Rk9EWENYcHpvcFlMNlhGeTFCR0p5U2R0OV9kc0VrWm03QmdsdW91OXQtSm5lTTIyZzhCdzVUN0JUT1pGTE1rYV8teGhfdm9kd3ZYMlI2ZHdaaG45V2NqNUZJUWdPVmVVSDA4YTRUbFEzZUN1dTEtRFdzVDYzallVMW9jdzhsSDBQdHhXekJ1a2N3QnMxMmozUkJQaVBpSTlLcF9VM01GbUJkMTVyUHJJQnJadnhXZFJyeGgwN3lyUDgwbjBZdzVJY04xOHZQQ2xNV1FtVV9uRnZKYWt4S0zSAY4CQVVfeXFMT2FEUUxpWW1jZC1OLXlzVzFBUDhLdmV3RlJudDQyNV9aNFpKX2Uwd2doYUJlbE1zMzBab3hrVE5tX3NQWE1fTklhaWd1NGpEdDJHTDF5dWtWRWljSVVFSDQ3bWMzYmxYak9pV0ZIRGY4X3VJcmZUVEpPV2JaT3pZNXFmT09OZ0l6YXhtaG1EblRsQ1FFMVZMWXRHUkVwSERJaDJFR2JTeXE5Y051TDRuRkRlOElVYUtBSlBfSlRBYWlFcWZGalFpT1ZtLVM5YzRBMXctd0FSTU1yY2lKaGVGMVRCU0xyRnBvLWJSVjNzRU4wbnU4MkotcmZVSTRiSUNSSW5zYk5rVHZieG9VVFZn?oc=5",
-      "summary": "Oil Price Today (December 11): Brent crude falls below $89 despite attack threats. What’s behind the dip? The Economic Times",
-      "published": "2026-12-11T02:34:42+00:00",
-      "source": "Archive Global Brent recent",
-      "region": "Global",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-16T21:02:49.815094+00:00",
-      "sector": "Oil",
-      "country": "Unknown",
-      "lat": null,
-      "lon": null,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "negative",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event contributes to a sustained reduction in Kazakhstan's realized crude export price",
-          "mechanism": "Lower realized oil prices may reduce producers' export receipts and petroleum-related fiscal proceeds, depending on volumes, taxation and price differentials.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "positive",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event contributes to a sustained reduction in Kazakhstan's realized crude export price",
-          "mechanism": "Lower global oil prices may reduce some import, transport and energy-input costs, depending on fuel pricing, FX and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "be07b65dd47500878d",
-      "title": "Kazakhstan's medicine imports from Russia rise 15.3% by volume - Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wWUUzM3FRTWVMM25MZHlERC1BajVEaHQ1cFB2OHBBWllOSktMWFZWUkoya0psMjJQYWlYaDJGQ2NUVGdQNzVVd3VKMmJFZlBheEZKU3JSZVZnTm05cmxB?oc=5",
-      "summary": "Kazakhstan's medicine imports from Russia rise 15.3% by volume Trend News Agency",
-      "published": "2026-12-11T01:16:00+00:00",
-      "source": "Archive Kazakhstan Economy recent",
-      "region": "Kazakhstan",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Trade",
-      "country": "Russia",
-      "lat": 61,
-      "lon": 105,
-      "direction": "Unknown",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "fe45db09a1272fa5f5",
-      "title": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQNnJ2bGFOU1NmWldNdDU3YnF6SHJ3S3JHdjNON3RNZmlUUjlaaldTUGlzRGhIQm12cGRNNWxMSmZyejRwWEtTZzBuRUtQQUJsZmhwb3JrUnd0LTZiMUNfeWx5OFlUTlJTSkdQWExjY1l4WWRtakg0aFN1NlRKT2hUYjJGMnUyUFJnbVhvYURQSXdOVmpyZ0wxS0hEbjZLdkFiUlN6NFN5SDNBTzJpaVBsVFFlbkQ2SGk3eVJvbU9JeWhpMXlra3hqV2dwOXl3RVJOb1MzOTFvLWh4dHdiZl8wMEo2aGpoN1BjeU5RUFQtc3NELXg2NXJFOEVjRURudzRVcmw4MWxnTlpMTWZGeVVIMHNZeTFib1lRYmfSAaICQVVfeXFMT1hadnRyY3VjT0U5UlJBZWpkY1RibFFCR3RiZjRIX2NKS2VIcG9GNkpNSHZzVXJRSGJrR2pqRmR6R2c0bEtDcDdCY09WMl9FeHBrQ2hPWjNrbWoyeVZOX3ZHNHY0dUQ5YllKZjJPR2xISlBMckNJNjROZkVQVmlic0loWUtpU1lEZ3RtMF93MDZ2ckdDWXVIWGpjZ3FPWGk0bWVYcEd4R25obm1nTjdYdC1DRnQ5UUhnd05KTVNyTWFFS0JTSXItMnRaWXU0RWVlMVFXOFdKTFcyY2ZBMXpiZmJFcGdqQ3ZrYzFGaldCVDZsVFFKdE9IUVVMejRpampXUHFoUzg3T0VJU1MyWlNrT0NJTUdzclNmZ0tUZTdHa1Etdmc?oc=5",
-      "summary": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? NDTV Profit",
-      "published": "2026-12-11T00:50:08+00:00",
-      "source": "Archive Global Brent recent",
-      "region": "Global",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-11T05:51:50.524770+00:00",
-      "sector": "Oil",
-      "country": "Unknown",
-      "lat": null,
-      "lon": null,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "b9eaaa0c75f307dea7",
-      "title": "Nigeria eyes higher OPEC quota as production capacity rises - Punch Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkR5enZzcGZrU295dXgzekVPNEgzbVlqQVAyQzBuaXRGNmIxMjZaZUNGaEtpa1BRRkttR2JtWG4xVFJNTW90MWlMdjFvQ25HU3hqN05BRHZCeXNhNVNyaGZ5cDVsb19CWTdjLXU1bGdFR0FhNlhfTWJISnJwTHAwTkFXRGxvVlU?oc=5",
-      "summary": "Nigeria eyes higher OPEC quota as production capacity rises Punch Newspapers",
-      "published": "2026-12-11T00:31:01+00:00",
-      "source": "Archive Oil Market OPEC recent",
-      "region": "Global",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-11T05:51:50.524770+00:00",
-      "sector": "Oil",
-      "country": "Nigeria",
-      "lat": 9,
-      "lon": 8,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "98a2953fed648e0f74",
-      "title": "A tanker attacked in Gulf of Aden, Trump invites Eisenkot to the White House, and more Mideast news - WHEC.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRFdobW5ZSDZURHl0aldpMUZRVmRWYnVaY1dpVVJLSTFPc0lQbGdOeDJXSHBWeVVfLUxScV9TLVU0MUh1QngxMmgySUJUZTNzaUp5N1YxODl5ZFFVMGlrWFRicWtEdXN2eWlSOUJIQVA1bW5IcnRycmhhRWJMLTAtV24tMFNjTFd5R05vQXFnQWZzck03NlpiWS1yeGNMbm53bXd3TWhpckdZckZuSGJ6WW83aUluZXRiYnVrNjB1TU9DTmJMYlBnVzM4WQ?oc=5",
-      "summary": "A tanker attacked in Gulf of Aden, Trump invites Eisenkot to the White House, and more Mideast news WHEC.com",
-      "published": "2026-12-11T00:10:36+00:00",
-      "source": "Archive Red Sea Actual Blockage recent",
-      "region": "MENA",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-13T04:24:26.024223+00:00",
-      "sector": "Transport",
-      "country": "Unknown",
-      "lat": null,
-      "lon": null,
-      "direction": "Unknown",
-      "tier": "External shock watch",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Transit, freight and insurance costs can affect Kazakhstan trade routes",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "cf92e093ac29a5c954",
-      "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0N0OWRTclNlSzJDLWxrNTJTUmh2eWdxYUItVWpnejNLaExPRmttelltWVFlWmIta2pMeWZ2NWg0NFlrWVpZaUZsRTI5d0tITk1RdG9ac3hqTkhoeVlBNDJCRmZ0OWFCd0phUEstTzNpZ0FRaHBYeDdORU1DdE44bURxRWs4amFTVUx6Y3ZTb0ZjTk1KeU5QOXgwSmhTbkZneV9CSjgtajZqV3VnZzJjV19UT1lUUHJDbm1yUGlB?oc=5",
-      "summary": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz Anadolu Ajansı",
-      "published": "2026-12-11T00:08:38+00:00",
-      "source": "Archive Hormuz Oil recent",
-      "region": "MENA",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-12T05:52:10.176224+00:00",
-      "sector": "Oil",
-      "country": "Strait of Hormuz",
-      "lat": 26.6,
-      "lon": 56.3,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "origin_type": "Maritime chokepoint",
-      "investigation_stage": "Corroborated reporting; primary evidence missing",
-      "evidence_sources_count": 2,
-      "human_reviewed": false
-    },
-    {
-      "id": "8343f4386924730c79",
-      "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5",
-      "summary": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz Anadolu Ajansı",
-      "published": "2026-12-11T00:08:03+00:00",
-      "source": "Archive Hormuz Oil recent",
-      "region": "MENA",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-11T05:51:50.524770+00:00",
-      "sector": "Oil",
-      "country": "Strait of Hormuz",
-      "lat": 26.6,
-      "lon": 56.3,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "origin_type": "Maritime chokepoint",
-      "investigation_stage": "Corroborated reporting; primary evidence missing",
-      "evidence_sources_count": 2,
-      "human_reviewed": false
-    },
-    {
-      "id": "1d21a3136d85820cfb",
-      "title": "Brent crude rises 0.5% on December 10 after tanker attacks - Nation Thailand",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wMmtDTlZvQ1N4Q2Q3WHJnR19VQmNlei1lOTVjdkxwRm1Qc2FrdDhGN01RSUlmY3RPMWRZZFVuZHdmNlpHSWdRS0FNalQ5TUo4S2doQUVWY1BEZmtDcWo4?oc=5",
-      "summary": "Brent crude rises 0.5% on December 10 after tanker attacks Nation Thailand",
-      "published": "2026-12-10T23:52:00+00:00",
-      "source": "Archive Global Brent recent",
-      "region": "Global",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-13T04:24:26.024223+00:00",
-      "sector": "Oil",
-      "country": "Thailand",
-      "lat": 15,
-      "lon": 101,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
-    },
-    {
-      "id": "89f37b8d62c8d1d2c8",
-      "title": "Iran War: The Strait of Hormuz Oil Shock Is Now Heading West - EnergyNow",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclFDVnNHWEdUcGRrbGpPT1JZWXN0TmV6SnBZVS1hN1loeDRSNGRuNTVEcFZjLUJYX0cweDUzZXFFQWMzREhsTVJJalNmNGhBWmZjaFllREIzWmcxYnlscGhzWjhPODVSLUdEUC1qYnRpTjFsUFlVX09DYVYyZWVRSENYdlFUREt3N3QzYTFkd09vTE0?oc=5",
-      "summary": "Iran War: The Strait of Hormuz Oil Shock Is Now Heading West EnergyNow",
-      "published": "2026-12-10T21:58:59+00:00",
-      "source": "Google News LATAM",
-      "region": "LATAM",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-15T10:04:01.310753+00:00",
-      "sector": "Oil",
-      "country": "Strait of Hormuz",
-      "lat": 26.6,
-      "lon": 56.3,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "origin_type": "Maritime chokepoint",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false
     }
   ],
-  "investigation_generated_at": "2026-12-22T19:18:42.779258+00:00"
+  "investigation_generated_at": "2026-12-23T05:59:03.379783+00:00"
 }
