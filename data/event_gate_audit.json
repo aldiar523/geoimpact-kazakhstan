@@ -1,19 +1,323 @@
 {
-  "generated_at": "2026-12-30T06:22:50.181960+00:00",
+  "generated_at": "2026-12-30T19:30:01.362772+00:00",
   "lookback_start": "2026-11-30",
   "lookback_end": "2026-12-30",
   "all_reports": 800,
-  "eligible_reports": 30,
+  "eligible_reports": 33,
   "displayed_event_groups": 14,
-  "indicator_groups": 9,
-  "filtered_reports": 770,
+  "indicator_groups": 11,
+  "filtered_reports": 767,
   "excluded_by_kind": {
-    "unlinked": 112,
-    "background": 658
+    "background": 656,
+    "unlinked": 110,
+    "analysis": 1
   },
   "high_priority_event_groups": 4,
   "source_reviewed_groups": 0,
   "decision_log": [
+    {
+      "id": "c1790be79b2938cee0",
+      "date": "2026-12-30T19:17:00+00:00",
+      "title": "Oil prices rise as trouble returns to the Strait of Hormuz - TheStreet",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "72c00c40ed58a114a5",
+      "date": "2026-12-30T17:01:12+00:00",
+      "title": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026 - WWD",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "6272b7f8259ca86802",
+      "date": "2026-12-30T15:17:00+00:00",
+      "title": "Kazakhstan's car imports from Mexico fall 25% in Jan-Oct 2026 - Trend News Agency",
+      "sector": "Trade",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "746f98f5828c254210",
+      "date": "2026-12-30T15:04:31+00:00",
+      "title": "Kazakhstan in 2026: New Constitution, billions in investment and a growing economy - Euronews.com",
+      "sector": "Finance",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "c61c639b9542eadaa9",
+      "date": "2026-12-30T14:46:33+00:00",
+      "title": "New horizons in Kazakhstan’s investment cooperation - Silk Way TV",
+      "sector": "Finance",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "b62e0793d7899c553f",
+      "date": "2026-12-30T14:15:00+00:00",
+      "title": "Oil pipeline from Russia to Uzbekistan \"reached\" India: Kazakhstan was surprised by the volume - EADaily",
+      "sector": "Oil",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "3a9d703b3d553882aa",
+      "date": "2026-12-30T14:04:53+00:00",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "4131ed01676280c917",
+      "date": "2026-12-30T13:30:00+00:00",
+      "title": "Kazakhstan's wheat exports down by 13% - АПК-Інформ",
+      "sector": "Food",
+      "tier": "Kazakhstan mentioned",
+      "included": true,
+      "reason": "Kazakhstan explicitly exposed; measured or sharp change",
+      "score": 5,
+      "kind": "measured development",
+      "priority": "review",
+      "pathway": "kazakhstan-direct"
+    },
+    {
+      "id": "c7e4bdb7daac69ca6f",
+      "date": "2026-12-30T12:21:53+00:00",
+      "title": "Russia Sends Sanctioned LNG Tanker On Rare Midwinter Voyage Through Arctic Waters - Marine Insight",
+      "sector": "Trade",
+      "tier": "External shock watch",
+      "included": false,
+      "reason": "No documented or specific plausible Kazakhstan transmission",
+      "score": 4,
+      "kind": "unlinked"
+    },
+    {
+      "id": "a9b0a131b780bdaae7",
+      "date": "2026-12-30T12:02:28+00:00",
+      "title": "Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve - Yahoo Finance",
+      "sector": "Mining",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "eeca4afc26d18ada6f",
+      "date": "2026-12-30T11:58:13+00:00",
+      "title": "5 oil tankers catch fire in Strait of Hormuz: Iranian media - Anadolu Ajansı",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "9970760df1375eb544",
+      "date": "2026-12-30T11:27:15+00:00",
+      "title": "Kazakh products go global as export contracts reach $660 mln - jiji press",
+      "sector": "Trade",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "34eaeda81bdfab555b",
+      "date": "2026-12-30T11:21:03+00:00",
+      "title": "Kazakhstan’s digital transformation: year in review - Silk Way TV",
+      "sector": "Digital",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "4ba09a940b0079e538",
+      "date": "2026-12-30T11:14:01+00:00",
+      "title": "Agricultural investment in East Kazakhstan doubles to over 50 billion tenge - Dairynews.today",
+      "sector": "Food",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "549660ddb4d60a4736",
+      "date": "2026-12-30T10:02:29+00:00",
+      "title": "Iran Says Two More Oil Tankers Exploded Near the Strait of Hormuz - PrimeXBT",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": true,
+      "reason": "global commodity or infrastructure channel; concrete reported development",
+      "score": 7,
+      "kind": "reported action",
+      "priority": "high",
+      "pathway": "systemic-market"
+    },
+    {
+      "id": "cc749344cd142f42c0",
+      "date": "2026-12-30T09:30:00+00:00",
+      "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "99f01b95593e7406d6",
+      "date": "2026-12-30T09:23:48+00:00",
+      "title": "Iran will keep Strait of Hormuz closed and break US blockade, Khamenei aide says - Iran International",
+      "sector": "Oil",
+      "tier": "External shock watch",
+      "included": false,
+      "reason": "No documented or specific plausible Kazakhstan transmission",
+      "score": 4,
+      "kind": "unlinked"
+    },
+    {
+      "id": "7fd9cf5cef8bbdce34",
+      "date": "2026-12-30T09:21:03+00:00",
+      "title": "Kazakhstan eyes new export opportunities in markets of two billion people - Qazinform",
+      "sector": "Trade",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": -2,
+      "kind": "background"
+    },
+    {
+      "id": "e463492df3f1d7753e",
+      "date": "2026-12-30T09:07:33+00:00",
+      "title": "Kazakhstan plans to continue electricity supplies to Kyrgyzstan next winter - Economist.kg",
+      "sector": "Electricity",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": -2,
+      "kind": "background"
+    },
+    {
+      "id": "6cb811177137f7854f",
+      "date": "2026-12-30T07:35:36+00:00",
+      "title": "Kazakhstan–China rail freight up by 8% - RailFreight.com",
+      "sector": "Transport",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "9c8e2dd675af30fddd",
+      "date": "2026-12-30T07:29:09+00:00",
+      "title": "CF Stock Surged Over 45% In 2026 While Rivals Lagged — What Happened To Fertilizer Stocks When The Strait of Hormuz Shut Down? - Stocktwits",
+      "sector": "Oil",
+      "tier": "External shock watch",
+      "included": false,
+      "reason": "Analysis/commentary; source material rather than a new event",
+      "score": 1,
+      "kind": "analysis"
+    },
+    {
+      "id": "b3697207aaeced64bb",
+      "date": "2026-12-30T07:22:59+00:00",
+      "title": "Kazakhstan ratifies SMIIC charter to expand trade with OIC member states - Trend News Agency",
+      "sector": "Trade",
+      "tier": "Kazakhstan mentioned",
+      "included": true,
+      "reason": "Kazakhstan explicitly exposed; concrete reported development",
+      "score": 6,
+      "kind": "reported action",
+      "priority": "medium",
+      "pathway": "kazakhstan-direct"
+    },
+    {
+      "id": "d524f179dca089b466",
+      "date": "2026-12-30T06:37:08+00:00",
+      "title": "Kazakhstan looks to export AI computing services as Firebird develops $5.7 billion project - CEO Magazyn",
+      "sector": "Digital",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "2be8b397cf377daa94",
+      "date": "2026-12-30T06:14:29+00:00",
+      "title": "Three More Tankers Catch Fire East of Strait of Hormuz - WANA News Agency",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "a419409a479d392004",
+      "date": "2026-12-30T06:14:00+00:00",
+      "title": "Two oil tankers hit naval mines in Strait of Hormuz, IRGC says - AzerNews",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "4eb6512e65c7c3d930",
+      "date": "2026-12-30T06:08:15+00:00",
+      "title": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait - Tasnim",
+      "sector": "Oil",
+      "tier": "External shock watch",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 0,
+      "kind": "background"
+    },
+    {
+      "id": "9213204bf0b036e54c",
+      "date": "2026-12-30T05:59:29+00:00",
+      "title": "Lokpobiri: OPEC Open to Raising Nigeria’s Crude Quota in 2027 - THISDAYLIVE",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
     {
       "id": "be03b84fdfec55f111",
       "date": "2026-12-30T05:45:00+00:00",
@@ -40,6 +344,17 @@
       "id": "d19e8feef7ae8be5a3",
       "date": "2026-12-30T04:51:00+00:00",
       "title": "Kyrgyzstan's butter exports to Kazakhstan drop nearly 79% - AKIpress News Agency",
+      "sector": "Trade",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "bdef20b93731e68f7d",
+      "date": "2026-12-30T04:26:00+00:00",
+      "title": "Kazakhstan's IT Services Exports Grow 45-Fold in Six Years - 24.kz",
       "sector": "Trade",
       "tier": "Kazakhstan mentioned",
       "included": false,
@@ -79,6 +394,17 @@
       "reason": "No discrete incident, implemented decision, or material measurable change",
       "score": 2,
       "kind": "background"
+    },
+    {
+      "id": "b86ad771624b30932c",
+      "date": "2026-12-30T01:34:11+00:00",
+      "title": "Maersk imposes $1,000 surcharge on each container transiting Strait of Hormuz - India Shipping News",
+      "sector": "Oil",
+      "tier": "External shock watch",
+      "included": false,
+      "reason": "No documented or specific plausible Kazakhstan transmission",
+      "score": 4,
+      "kind": "unlinked"
     },
     {
       "id": "ee0337119e782cb286",
@@ -167,6 +493,19 @@
       "reason": "No documented or specific plausible Kazakhstan transmission",
       "score": 4,
       "kind": "unlinked"
+    },
+    {
+      "id": "a31185a48dc4c25a8d",
+      "date": "2026-12-29T21:00:00+00:00",
+      "title": "Kazakhstan increases IT exports 45-fold in six years - TV BRICS",
+      "sector": "Trade",
+      "tier": "Kazakhstan mentioned",
+      "included": true,
+      "reason": "Kazakhstan explicitly exposed; measured or sharp change",
+      "score": 5,
+      "kind": "measured development",
+      "priority": "review",
+      "pathway": "kazakhstan-direct"
     },
     {
       "id": "08b60e0783de72ea2c",
@@ -375,6 +714,17 @@
       "included": false,
       "reason": "No discrete incident, implemented decision, or material measurable change",
       "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "2891d22e9ca80d4041",
+      "date": "2026-12-29T13:40:45+00:00",
+      "title": "Hormuz Reopening Could be OPEC’s Undoing: Bousso - EnergyNow",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": -1,
       "kind": "background"
     },
     {
@@ -633,6 +983,17 @@
       "kind": "background"
     },
     {
+      "id": "931fdfbbebba9340fe",
+      "date": "2026-12-29T08:00:00+00:00",
+      "title": "Will mobile and internet tariffs rise sharply in Kazakhstan in 2027? - Kazakhstan Today",
+      "sector": "Digital",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": -8,
+      "kind": "background"
+    },
+    {
       "id": "9b6015de95c615099d",
       "date": "2026-12-29T07:30:00+00:00",
       "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
@@ -653,6 +1014,17 @@
       "reason": "No documented or specific plausible Kazakhstan transmission",
       "score": 4,
       "kind": "unlinked"
+    },
+    {
+      "id": "908142b593fe6a2398",
+      "date": "2026-12-29T07:02:01+00:00",
+      "title": "Brent Crude Rebounds to $91.21 as Strait of Hormuz Attacks Renew Supply Concerns - Investors King",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
     },
     {
       "id": "3aa3b548cd48d6ea7b",
@@ -943,6 +1315,17 @@
       "kind": "background"
     },
     {
+      "id": "a10db037930c1bb8d6",
+      "date": "2026-12-28T17:57:26+00:00",
+      "title": "Sanctioned Russian ship Baltic Leader likely sank off Egypt - The Defence Blog",
+      "sector": "Trade",
+      "tier": "External shock watch",
+      "included": false,
+      "reason": "No documented or specific plausible Kazakhstan transmission",
+      "score": 4,
+      "kind": "unlinked"
+    },
+    {
       "id": "900f14875eb1d6e5c2",
       "date": "2026-12-28T17:46:49+00:00",
       "title": "Tanker struck by projectile while leaving Strait of Hormuz - Middle East Online",
@@ -955,6 +1338,17 @@
     },
     {
       "id": "b98d4b5b7c65688625",
+      "date": "2026-12-28T17:21:12+00:00",
+      "title": "1 crew member injured as tanker hit off Oman near Strait of Hormuz - Anadolu Ajansı",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "586b049f9bcf56dfc9",
       "date": "2026-12-28T17:21:12+00:00",
       "title": "1 crew member injured as tanker hit off Oman near Strait of Hormuz - Anadolu Ajansı",
       "sector": "Oil",
@@ -1310,6 +1704,17 @@
       "kind": "background"
     },
     {
+      "id": "f604599e6f13e21957",
+      "date": "2026-12-28T06:43:34+00:00",
+      "title": "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
+      "sector": "Oil",
+      "tier": "External shock watch",
+      "included": false,
+      "reason": "No documented or specific plausible Kazakhstan transmission",
+      "score": 4,
+      "kind": "unlinked"
+    },
+    {
       "id": "bf97b734bdd3cf3ec5",
       "date": "2026-12-28T06:41:28+00:00",
       "title": "Brent Crude Oil Slips to $90.67 as Prospects of US–Iran Talks Ease Supply Concerns - Investors King",
@@ -1373,6 +1778,17 @@
       "included": false,
       "reason": "No discrete incident, implemented decision, or material measurable change",
       "score": -2,
+      "kind": "background"
+    },
+    {
+      "id": "9bbea6c09dc2d2333b",
+      "date": "2026-12-28T05:00:00+00:00",
+      "title": "Kazakhstan’s transport sector in 2026: Infrastructure development and transit growth - Trend News Agency",
+      "sector": "Transport",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
       "kind": "background"
     },
     {
@@ -1885,6 +2301,17 @@
       "id": "43c1a91c6d5de73407",
       "date": "2026-12-27T05:15:30+00:00",
       "title": "Kazakhstan's Data Center Valley faces energy and environmental concern - Euronews.com",
+      "sector": "Digital",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
+    },
+    {
+      "id": "69bcdee4027765ea29",
+      "date": "2026-12-27T05:15:30+00:00",
+      "title": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns - Newswav",
       "sector": "Digital",
       "tier": "Kazakhstan mentioned",
       "included": false,
@@ -5259,6 +5686,17 @@
       "kind": "background"
     },
     {
+      "id": "163d2ff0974d59181f",
+      "date": "2026-12-22T08:00:00+00:00",
+      "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": -3,
+      "kind": "background"
+    },
+    {
       "id": "9fc75ab0bd4f95252f",
       "date": "2026-12-22T07:40:04+00:00",
       "title": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz - Anadolu Ajansı",
@@ -5542,6 +5980,17 @@
       "included": false,
       "reason": "No discrete incident, implemented decision, or material measurable change",
       "score": 3,
+      "kind": "background"
+    },
+    {
+      "id": "a0903d6c6518ae1b31",
+      "date": "2026-12-21T21:42:13+00:00",
+      "title": "Kazakhstan Targets One Million Barrels of Oil a Day at Shell-Backed Kashagan Despite Continuing Multibillion-Dollar Environmental Dispute - Royal Dutch Shell Plc .com",
+      "sector": "Oil",
+      "tier": "Named asset match",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 6,
       "kind": "background"
     },
     {
@@ -7163,6 +7612,17 @@
       "kind": "background"
     },
     {
+      "id": "ae897ad1e133d0cbb2",
+      "date": "2026-12-19T08:00:00+00:00",
+      "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
+      "sector": "Oil",
+      "tier": "Systemic-market candidate",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 3,
+      "kind": "background"
+    },
+    {
       "id": "7540a0cf28b297150b",
       "date": "2026-12-19T07:23:16+00:00",
       "title": "Latvia Risks Losing Transit Ties with Kazakhstan, Uzbekistan Over Russian Border Closure - Caspian Post",
@@ -7273,6 +7733,17 @@
       "reason": "No documented or specific plausible Kazakhstan transmission",
       "score": 4,
       "kind": "unlinked"
+    },
+    {
+      "id": "5a31582e76845d9775",
+      "date": "2026-12-19T03:16:25+00:00",
+      "title": "Kazakhstan Signs Law Easing Freight Transport With Turkmenistan - business.com.tm",
+      "sector": "Cross-sector",
+      "tier": "Kazakhstan mentioned",
+      "included": false,
+      "reason": "No discrete incident, implemented decision, or material measurable change",
+      "score": 2,
+      "kind": "background"
     },
     {
       "id": "07dc41dd48b5b90cb6",
@@ -8403,470 +8874,6 @@
       "id": "82998cb3729cfccc1e",
       "date": "2026-12-17T18:08:08+00:00",
       "title": "Kazakhstan and four other nations to pilot cross-border QR payments in 2027 - Qazinform",
-      "sector": "Finance",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "79864ff467f37e53eb",
-      "date": "2026-12-17T17:41:51+00:00",
-      "title": "Kazakhstan's Lavrentyev Group Considered Raiffeisen Russia Acquisition - Global Banking & Finance Review",
-      "sector": "Finance",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "7290e295f7a3bd0d1a",
-      "date": "2026-12-17T16:50:29+00:00",
-      "title": "Kazakhstan says oil transit via Atyrau–Samara pipeline operating normally as Druzhba route to Germany stays shut - Pipeline and Gas Journal",
-      "sector": "Oil",
-      "tier": "Named asset match",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 6,
-      "kind": "background"
-    },
-    {
-      "id": "6e033a778ba7a5f733",
-      "date": "2026-12-17T16:41:44+00:00",
-      "title": "Kazakhstan schedules overhauls at Tengiz and Kashagan for summer 2027 - jiji press",
-      "sector": "Oil",
-      "tier": "Named asset match",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 6,
-      "kind": "background"
-    },
-    {
-      "id": "c9d847112e803eeeb9",
-      "date": "2026-12-17T16:28:00+00:00",
-      "title": "Sanctioned Tanker Exits Hormuz With Transponders Switched On - Rigzone",
-      "sector": "Trade",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No documented or specific plausible Kazakhstan transmission",
-      "score": 4,
-      "kind": "unlinked"
-    },
-    {
-      "id": "2f90fa4e83f82a1a7a",
-      "date": "2026-12-17T16:26:34+00:00",
-      "title": "Kazakhstan's Digital Tenge: How It Works and What It Offers - Caspian Post",
-      "sector": "Finance",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "d5495ec6a74de7f773",
-      "date": "2026-12-17T16:15:00+00:00",
-      "title": "Kazakhstan's Uranium Supply Role Keeps Nuclear Fuel Buyers Focused on Contract Security - kalkine.ca",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "ef50ec499fe1c4e119",
-      "date": "2026-12-17T15:56:32+00:00",
-      "title": "Oil prices swung through 2026 as war with Iran disrupted shipping - qz.com",
-      "sector": "Transport",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 0,
-      "kind": "background"
-    },
-    {
-      "id": "70045215188bede6d9",
-      "date": "2026-12-17T15:56:15+00:00",
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like? - Al Jazeera",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": -7,
-      "kind": "background"
-    },
-    {
-      "id": "1c6aa8b46ebbfe3413",
-      "date": "2026-12-17T15:51:26+00:00",
-      "title": "Kazakhstan, Malaysia eye deeper trade and investment cooperation - jiji press",
-      "sector": "Finance",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": -2,
-      "kind": "background"
-    },
-    {
-      "id": "3b400b9fa79ce0a9a7",
-      "date": "2026-12-17T15:49:27+00:00",
-      "title": "Kazakhstan, Malaysia eye deeper trade and investment cooperation - Qazinform",
-      "sector": "Finance",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": -2,
-      "kind": "background"
-    },
-    {
-      "id": "8c38b87f3b809ac33d",
-      "date": "2026-12-17T15:43:36+00:00",
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": -7,
-      "kind": "background"
-    },
-    {
-      "id": "d83c9143814bed0e8f",
-      "date": "2026-12-17T15:28:00+00:00",
-      "title": "Kazakhstan-Belarus trade turnover rises 14.2% in 10M 2026 - Trend News Agency",
-      "sector": "Trade",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "4e4d5982b219dbef3f",
-      "date": "2026-12-17T15:14:19+00:00",
-      "title": "The Strait of Hormuz carries a fifth of world oil and moves prices - qz.com",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 3,
-      "kind": "background"
-    },
-    {
-      "id": "d1a93ef7ec921b219e",
-      "date": "2026-12-17T15:10:37+00:00",
-      "title": "Kazakh Energy Ministry: Buying Russian Gas Is 'Normal' - infohub.kz",
-      "sector": "Cross-sector",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "7b019e4119cfbeb38a",
-      "date": "2026-12-17T15:00:00+00:00",
-      "title": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China - Chosunbiz",
-      "sector": "Trade",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 0,
-      "kind": "background"
-    },
-    {
-      "id": "58fbd11d5bd333e7e8",
-      "date": "2026-12-17T14:33:41+00:00",
-      "title": "Kazakhstan’s Oil Output Plummets After Drone Attacks Forced Exporting Terminal Closure, Sources Say - EnergyNow.com",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "c224bf64a855760884",
-      "date": "2026-12-17T13:52:54+00:00",
-      "title": "Iran is Ramping Up Attacks in the Strait of Hormuz. Oil Prices Are Climbing. - International Business Times",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 3,
-      "kind": "background"
-    },
-    {
-      "id": "f9af238c9b9a731d8d",
-      "date": "2026-12-17T13:47:58+00:00",
-      "title": "EU court backs sanctions on Russian oligarchs as bloc tightens screws on Moscow - EU Perspectives",
-      "sector": "Trade",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No documented or specific plausible Kazakhstan transmission",
-      "score": 4,
-      "kind": "unlinked"
-    },
-    {
-      "id": "9a791afbbf538cbc85",
-      "date": "2026-12-17T13:36:24+00:00",
-      "title": "FC Astana transferred to private investor - jiji press",
-      "sector": "Cross-sector",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "9019ca259ee8b8e5d7",
-      "date": "2026-12-17T13:29:44+00:00",
-      "title": "Oil Prices Rise After Reports Container Ships in Hormuz Hit by Gunfire - EnergyNow.com",
-      "sector": "Oil",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No documented or specific plausible Kazakhstan transmission",
-      "score": 4,
-      "kind": "unlinked"
-    },
-    {
-      "id": "701f97011ed5aaf416",
-      "date": "2026-12-17T12:58:35+00:00",
-      "title": "Kazakhstan says oil transit via Russian pipeline operating normally - marketscreener.com",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "d60360f0b5237ee5b5",
-      "date": "2026-12-17T12:45:54+00:00",
-      "title": "Another Oil Tanker Reportedly Hit in Strait of Hormuz - WANA News Agency",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 3,
-      "kind": "background"
-    },
-    {
-      "id": "5c5fc20f3eaf817765",
-      "date": "2026-12-17T12:40:04+00:00",
-      "title": "Kazakhstan remains committed to the OPEC+ deal, IFX reports - Newsquawk",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "f2935b265362ba8772",
-      "date": "2026-12-17T12:36:46+00:00",
-      "title": "Ishim-Astana gas pipeline: What will change for Kazakhstan? - Qazinform",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": -8,
-      "kind": "background"
-    },
-    {
-      "id": "58e584c09906e50b28",
-      "date": "2026-12-17T12:22:57+00:00",
-      "title": "$42.8bn in agreements and investment initiatives: outcomes of Kazakhstan's participation in the G20 summit - Kazakhstan Today",
-      "sector": "Finance",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "e35729768782018cb2",
-      "date": "2026-12-17T12:08:50+00:00",
-      "title": "Kazakhstan pledges reliable energy supplies to G20 countries - Euronews.com",
-      "sector": "Cross-sector",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "5334433fbeeaa713e0",
-      "date": "2026-12-17T12:08:50+00:00",
-      "title": "Kazakhstan pledges reliable energy supplies to G20 countries - Yahoo News Singapore",
-      "sector": "Cross-sector",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "abd9761e4ae2bf26ac",
-      "date": "2026-12-17T12:04:21+00:00",
-      "title": "The EU has imposed sanctions on MBANK. The bank intends to have them lifted. - open.kg",
-      "sector": "Trade",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No documented or specific plausible Kazakhstan transmission",
-      "score": 4,
-      "kind": "unlinked"
-    },
-    {
-      "id": "4faef6f2531beec249",
-      "date": "2026-12-17T11:55:44+00:00",
-      "title": "Iran Claims Two Tankers Hit Mines as It Tightens Hormuz Controls - Marine Link",
-      "sector": "Oil",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 0,
-      "kind": "background"
-    },
-    {
-      "id": "7c52cd88c7d4a51e62",
-      "date": "2026-12-17T11:49:37+00:00",
-      "title": "Tanker struck by unidentified projectile in Strait of Hormuz, UKMTO says - Iran International",
-      "sector": "Oil",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No documented or specific plausible Kazakhstan transmission",
-      "score": 4,
-      "kind": "unlinked"
-    },
-    {
-      "id": "fdfff166524f921da9",
-      "date": "2026-12-17T11:38:38+00:00",
-      "title": "Kazakhstan's oil transit via BTC pipeline to reach 1.65 million tonnes in 2026 – Akkenzhenov - Report.az",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "8470740dba3981975c",
-      "date": "2026-12-17T11:30:00+00:00",
-      "title": "EU adopts 22nd sanctions package against Russia and tightens restrictions on oil and LNG tankers - EXPRO Consulting",
-      "sector": "Trade",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No documented or specific plausible Kazakhstan transmission",
-      "score": 4,
-      "kind": "unlinked"
-    },
-    {
-      "id": "a844957d56e366ebef",
-      "date": "2026-12-17T11:29:18+00:00",
-      "title": "Kazakhstan loses around 5 million tonnes of oil output due to attacks on export infrastructure - Report.az",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "cd9fd6368532f1d267",
-      "date": "2026-12-17T11:28:48+00:00",
-      "title": "Kazakhstan’s Energy Minister says that two major oil fields will need maintenance in 2027 - Newsquawk",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": -2,
-      "kind": "background"
-    },
-    {
-      "id": "0cb976da518013cc88",
-      "date": "2026-12-17T11:25:00+00:00",
-      "title": "EU sanctions three entities in Kazakhstan, Uzbekistan and Turkmenistan under 22nd Russia package - AKIpress News Agency",
-      "sector": "Trade",
-      "tier": "Kazakhstan mentioned",
-      "included": true,
-      "reason": "Kazakhstan explicitly exposed; concrete reported development",
-      "score": 6,
-      "kind": "reported action",
-      "priority": "medium",
-      "pathway": "kazakhstan-direct"
-    },
-    {
-      "id": "69b47d6e18e2ae2245",
-      "date": "2026-12-17T11:23:05+00:00",
-      "title": "Veson Nautical: Geopolitical disruption drives shipping market shifts in 2026 - safety4sea",
-      "sector": "Transport",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 0,
-      "kind": "background"
-    },
-    {
-      "id": "06d552649b04c95aae",
-      "date": "2026-12-17T11:17:59+00:00",
-      "title": "Kazakhstan says oil transit via Atyrau-Samara pipeline operating normally - TradingView",
-      "sector": "Oil",
-      "tier": "Kazakhstan mentioned",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 2,
-      "kind": "background"
-    },
-    {
-      "id": "8d60481449fafe09ce",
-      "date": "2026-12-17T11:17:52+00:00",
-      "title": "Shafaq News..Iran reports new tanker mine incidents near Strait of Hormuz - شفق نيوز",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 3,
-      "kind": "background"
-    },
-    {
-      "id": "592e83d8e7e4e05411",
-      "date": "2026-12-17T10:59:47+00:00",
-      "title": "The EU has imposed sanctions on MBANK. The bank intends to seek their removal. - citykr.kg",
-      "sector": "Trade",
-      "tier": "External shock watch",
-      "included": false,
-      "reason": "No documented or specific plausible Kazakhstan transmission",
-      "score": 4,
-      "kind": "unlinked"
-    },
-    {
-      "id": "3d1602b82b596ded00",
-      "date": "2026-12-17T10:48:18+00:00",
-      "title": "Tanker catches fire after striking naval mine in Strait of Hormuz, Iranian army says - Anadolu Ajansı",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 3,
-      "kind": "background"
-    },
-    {
-      "id": "53722e77835f548937",
-      "date": "2026-12-17T10:47:00+00:00",
-      "title": "Two oil tankers hit mines near Strait of Hormuz, Iran says - Middle East Eye",
-      "sector": "Oil",
-      "tier": "Systemic-market candidate",
-      "included": false,
-      "reason": "No discrete incident, implemented decision, or material measurable change",
-      "score": 3,
-      "kind": "background"
-    },
-    {
-      "id": "2ebebaa3a0168d7d85",
-      "date": "2026-12-17T10:36:22+00:00",
-      "title": "Kazakhstan and U.S. announce USD 42.2B in agreements and investment initiatives - jiji press",
       "sector": "Finance",
       "tier": "Kazakhstan mentioned",
       "included": false,
