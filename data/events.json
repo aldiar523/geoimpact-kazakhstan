@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T19:30:01.362772+00:00",
-  "lookback_start": "2026-11-30",
-  "lookback_end": "2026-12-30",
+  "generated_at": "2026-12-31T06:18:32.698168+00:00",
+  "lookback_start": "2026-12-01",
+  "lookback_end": "2026-12-31",
   "status": "Provisional reported developments: eventness and Kazakhstan linkage screened; facts and impacts not independently verified",
   "events": [
     {
@@ -706,6 +706,161 @@
       "event_status": "Reported event candidate — not independently verified"
     },
     {
+      "id": "969cad8ab1a8bdce26",
+      "title": "Multiple reported tanker attacks and incidents near Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?oc=5",
+      "summary": "Related reporting grouped as one continuing situation. Individual incidents, dates and evidence remain in the linked articles. Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz Euronews.com",
+      "published": "2026-12-20T18:04:32+00:00",
+      "source": "Archive Hormuz Oil recent",
+      "region": "MENA",
+      "verification": "News candidate — not primary-source verified",
+      "detected_at": "2026-12-27T18:03:14.379320+00:00",
+      "sector": "Oil",
+      "country": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.3,
+      "direction": "Mixed",
+      "tier": "Systemic-market candidate",
+      "matches": [],
+      "probability": "Unassessed",
+      "severity": null,
+      "reason": "Potential global market exposure",
+      "event_type": "Oil / systemic market exposure",
+      "overall_effect": "mixed",
+      "scenario": true,
+      "impact_channels": [
+        {
+          "id": "oil-export-revenue",
+          "label": "Oil export earnings & fiscal receipts",
+          "direction": "positive",
+          "sector": "Oil / fiscal",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
+          "affected": [
+            "Oil producers",
+            "National Fund / state budget"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan assessment, June 2026",
+              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
+            }
+          ]
+        },
+        {
+          "id": "oil-import-cost",
+          "label": "Energy-import, freight & inflation exposure",
+          "direction": "negative",
+          "sector": "Prices / household",
+          "severity": null,
+          "observed": false,
+          "evidence_status": "conditional pathway",
+          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
+          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
+          "affected": [
+            "Fuel and energy consumers",
+            "Importers",
+            "Households"
+          ],
+          "source_links": [
+            {
+              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
+              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
+            }
+          ]
+        }
+      ],
+      "market_evidence": [
+        {
+          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
+          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
+          "role": "Background on physical exposure; not evidence that this report is correct"
+        },
+        {
+          "label": "IMF: Kazakhstan outlook (June 2026)",
+          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
+          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
+        },
+        {
+          "label": "IMF: Kazakhstan external risks (Nov 2025)",
+          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
+          "role": "Background on oil-price and CPC vulnerabilities"
+        }
+      ],
+      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
+      "origin_type": "Maritime chokepoint",
+      "investigation_stage": "Corroborated reporting; primary evidence missing",
+      "evidence_sources_count": 2,
+      "human_reviewed": false,
+      "triage": {
+        "included": true,
+        "kind": "reported incident",
+        "score": 7,
+        "priority": "high",
+        "reason": "global commodity or infrastructure channel; concrete reported development",
+        "source_role": "Publication count does not establish independent corroboration"
+      },
+      "news_group_id": "event-969cad8ab1a8bdce26",
+      "situation_cluster": "hormuz-tanker-incidents",
+      "article_count": 5,
+      "publisher_names": [
+        "anadolu ajansı",
+        "aol.co.uk",
+        "euronews.com",
+        "kurdistan24",
+        "newscord"
+      ],
+      "publisher_count_heuristic": 5,
+      "related_sources": [
+        {
+          "title": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz - Anadolu Ajansı",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGpXVDlvLVp4Z0M5XzB3VDlhSjd5b3BCeEpfRFJQV0Q3RWttWTUtOWZWY19VNkh6enlSTEhCX29HbjBmMFFDelZ0cWl2TGVKSEVVLTJyd05EWUJpWDl4MFpKdFB5TmtlRHVLV3M1YVJfME5DYnlyVnMyd09Jb0VLcW5ScXZZQzd3anozWlpkLVpfWXBqZHFtY0tvWjg2Uk5GNkowLTRMNGNwMFJCbEFrNGQ1eFl5UQ?oc=5",
+          "published": "2026-12-23T08:44:04+00:00",
+          "publisher_guess": "anadolu ajansı"
+        },
+        {
+          "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - AOL.co.uk",
+          "source": "Archive Hormuz Attacks Shipping recent",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWdmdERCc0RwQlpFeHlIOFc5UzB3U1dZZzhyaEhMczJJcEV4djI4YjdjanM1Ml9hUVBwRXduVTkwb09HRy01ZkxYVmhrRlJQLXpvcW9uaWgxNEtXaF9RdDUxTk95THVTSGZJNnZ5MjRKdHNzMzFFdnpXVXpCcHVIdVBn?oc=5",
+          "published": "2026-12-20T18:04:32+00:00",
+          "publisher_guess": "aol.co.uk"
+        },
+        {
+          "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - Euronews.com",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?oc=5",
+          "published": "2026-12-20T18:04:32+00:00",
+          "publisher_guess": "euronews.com"
+        },
+        {
+          "title": "IRGC Says Two More Tankers Exploded in Strait of Hormuz: 29 outlets compared - NewsCord",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTFRfeDZFMlFMVDRlRmpNTkR6Yjg4Uko4UG54N3hmbi0zMDYtd0ZLUHo2c1lTck1XbjdfV3BVdnhaSHFNajUtYW5zMkdJQ2V5YUU2QUdObXhIaDBIa0Q3VlQxeVhNdDBDM1diNFkzS1UxR2d2bGdqbzRxZVBWME05aktGV0RRM01oWHM1V2lnR3YtVG5UVlJBTXB3bUlYSkhieXNaSldkZV9LWUVDdmRNQkFCLXdQR014dHk1cTRxZmZzQzN3Tk5rMFlFTWI5YW8?oc=5",
+          "published": "2026-12-19T12:43:23+00:00",
+          "publisher_guess": "newscord"
+        },
+        {
+          "title": "Iran Says Four Oil Tankers Exploded After Hitting Mines in Strait of Hormuz - Kurdistan24",
+          "source": "Archive Hormuz Oil recent",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaExUVkR0WTVXbUt2aG95dkdMZi1RdnpnMjdCX1hzNXVKdGxsQnJXS3FyakcxUUQzTVV3aE9wYmRaY05xajA5MHN1YUpJU0pNLXlBTm1XQkF0QjRaMkotVEs5bURQQzJBM1MwLXRtaEppdWRxeUFONlFFNG9VYU5vcFU0R1o3cHd4WVh5VUtRUzZoVE1WTXZ2SHEyNmZzeDFqeTVfSlRLTlJjS29YMEROdG5sUWo0dnJwcFNB?oc=5",
+          "published": "2026-12-18T10:22:07+00:00",
+          "publisher_guess": "kurdistan24"
+        }
+      ],
+      "article_ids": [
+        "e3cbd5fc8da0893b87",
+        "a1c8e79fc855b8fc00",
+        "969cad8ab1a8bdce26",
+        "3f88146f2e67732177",
+        "8a63687a227c67e21e"
+      ],
+      "event_status": "Reported event candidate — not independently verified"
+    },
+    {
       "id": "3545124fe97b29e2c5",
       "title": "Kazakhstan's Nomapay to challenge its inclusion on EU sanctions list - Trend News Agency",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WQ2NTNmptMWhvQ3JJOTlEUnVWTXpRNnJXV2paX1NCV19NQTVXTTVYZXRYVG1oeVJabzNkel8xaVhEQkM0VTg3c0VEV3pPd3pyeHY3c3E3WUF1TzRVanhN?oc=5",
@@ -824,236 +979,6 @@
       ],
       "article_ids": [
         "f952cbee4ffb7918b0"
-      ],
-      "event_status": "Reported event candidate — not independently verified"
-    },
-    {
-      "id": "230aa1029983cd4bb5",
-      "title": "EU imposes sanctions on crypto operators in Kazakhstan, Kyrgyzstan, and Uzbekistan - КазТАГ",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEJGNXYxVnJHY0hPa2dNRGY1MHMwNVk1ZFAyb0otdnYzTDdLTkxOMmVVRkxQSHpEc2I4T0daZXRZNWVtWmh5VU1qTWdjbWd4ZGY4X3FodC1ZUEozTEZKZ2VaWGpuSDFyLXpLWXo1ZmJMOFV3alM5RnVDcVBrUGNoZWlvcmRwRGt0SFpIMG9Ra1d5cG1OZElDWVFWMS1zaXFHZWRra2dFV0M1WnM?oc=5",
-      "summary": "EU imposes sanctions on crypto operators in Kazakhstan, Kyrgyzstan, and Uzbekistan КазТАГ",
-      "published": "2026-12-18T04:05:16+00:00",
-      "source": "Archive Kazakhstan Russia recent",
-      "region": "Russia/Eurasia",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-18T17:42:34.525418+00:00",
-      "sector": "Trade",
-      "country": "Uzbekistan",
-      "lat": 41,
-      "lon": 64,
-      "direction": "Potential negative",
-      "tier": "Kazakhstan mentioned",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Kazakhstan explicitly mentioned",
-      "event_type": "Asset or policy investigation",
-      "overall_effect": "unknown",
-      "scenario": false,
-      "impact_channels": [],
-      "market_evidence": [],
-      "impact_summary": "Kazakhstan transmission and realised consequences need independent assessment.",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false,
-      "triage": {
-        "included": true,
-        "kind": "reported action",
-        "score": 6,
-        "priority": "medium",
-        "reason": "Kazakhstan explicitly exposed; concrete reported development",
-        "source_role": "Publication count does not establish independent corroboration"
-      },
-      "news_group_id": "event-230aa1029983cd4bb5",
-      "article_count": 1,
-      "publisher_names": [
-        "казтаг"
-      ],
-      "publisher_count_heuristic": 1,
-      "related_sources": [
-        {
-          "title": "EU imposes sanctions on crypto operators in Kazakhstan, Kyrgyzstan, and Uzbekistan - КазТАГ",
-          "source": "Archive Kazakhstan Russia recent",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEJGNXYxVnJHY0hPa2dNRGY1MHMwNVk1ZFAyb0otdnYzTDdLTkxOMmVVRkxQSHpEc2I4T0daZXRZNWVtWmh5VU1qTWdjbWd4ZGY4X3FodC1ZUEozTEZKZ2VaWGpuSDFyLXpLWXo1ZmJMOFV3alM5RnVDcVBrUGNoZWlvcmRwRGt0SFpIMG9Ra1d5cG1OZElDWVFWMS1zaXFHZWRra2dFV0M1WnM?oc=5",
-          "published": "2026-12-18T04:05:16+00:00",
-          "publisher_guess": "казтаг"
-        }
-      ],
-      "article_ids": [
-        "230aa1029983cd4bb5"
-      ],
-      "event_status": "Reported event candidate — not independently verified"
-    },
-    {
-      "id": "cc30b046993d95f943",
-      "title": "Multiple reported tanker attacks and incidents near Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHZ6M3NveUlTVm5vVVZMc1JqLS1ZdTdLVzNyeVRDOUpDLXlGWWsxNFdFWjcwQmF1NFU1dDc4OUFaRjVDYnVFRWthUmJWbXgtMU1zNHNUYVV3YURCLU1ORXdNSUJXZEZXek9yLUthRkloejF4eVgwRDljelVKdURGTlF6dnJERVZHZ1QyaXl1MEFWTU1tOWFnMGZPVjBmM3ExTzlXZWJZMW5fRXdDcncwYndSeFJ4Tml2XzFUTmpFd3NNN2JTemZDZzM2cTFESXkx?oc=5",
-      "summary": "Related reporting grouped as one continuing situation. Individual incidents, dates and evidence remain in the linked articles. Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' New York Post",
-      "published": "2026-12-17T20:14:00+00:00",
-      "source": "Archive Hormuz Oil recent",
-      "region": "MENA",
-      "verification": "News candidate — not primary-source verified",
-      "detected_at": "2026-12-18T05:20:42.743637+00:00",
-      "sector": "Oil",
-      "country": "Strait of Hormuz",
-      "lat": 26.6,
-      "lon": 56.3,
-      "direction": "Mixed",
-      "tier": "Systemic-market candidate",
-      "matches": [],
-      "probability": "Unassessed",
-      "severity": null,
-      "reason": "Potential global market exposure",
-      "event_type": "Oil / systemic market exposure",
-      "overall_effect": "mixed",
-      "scenario": true,
-      "impact_channels": [
-        {
-          "id": "oil-export-revenue",
-          "label": "Oil export earnings & fiscal receipts",
-          "direction": "positive",
-          "sector": "Oil / fiscal",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher realized export prices may increase gross oil receipts and oil-related fiscal revenues, holding volumes, tax rules and discounts constant.",
-          "affected": [
-            "Oil producers",
-            "National Fund / state budget"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan assessment, June 2026",
-              "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit"
-            }
-          ]
-        },
-        {
-          "id": "oil-import-cost",
-          "label": "Energy-import, freight & inflation exposure",
-          "direction": "negative",
-          "sector": "Prices / household",
-          "severity": null,
-          "observed": false,
-          "evidence_status": "conditional pathway",
-          "condition": "If the event raises and sustains global benchmark oil prices, with pass-through to Kazakhstan's realized export price",
-          "mechanism": "Higher international energy and freight costs may increase costs for importers, firms and households, depending on administered fuel prices, exchange rates and pass-through.",
-          "affected": [
-            "Fuel and energy consumers",
-            "Importers",
-            "Households"
-          ],
-          "source_links": [
-            {
-              "label": "IMF Kazakhstan risk analysis, Nov. 2025",
-              "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission"
-            }
-          ]
-        }
-      ],
-      "market_evidence": [
-        {
-          "label": "US EIA: World Oil Transit Chokepoints (updated March 2026)",
-          "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-          "role": "Background on physical exposure; not evidence that this report is correct"
-        },
-        {
-          "label": "IMF: Kazakhstan outlook (June 2026)",
-          "url": "https://www.imf.org/en/news/articles/2026/06/15/pr26207-kazakhstan-imf-staff-concludes-visit",
-          "role": "Background on oil and Kazakhstan macroeconomy; no article-specific causal estimate"
-        },
-        {
-          "label": "IMF: Kazakhstan external risks (Nov 2025)",
-          "url": "https://www.imf.org/en/news/articles/2025/11/20/cs-kazakhstan-staff-concluding-statement-for-the-2025-article-iv-mission",
-          "role": "Background on oil-price and CPC vulnerabilities"
-        }
-      ],
-      "impact_summary": "Two opposing price-mediated pathways are plausible under the stated condition. The headline alone does not establish the price change, net welfare effect, timing or magnitude.",
-      "origin_type": "Maritime chokepoint",
-      "investigation_stage": "Single news candidate; primary evidence missing",
-      "evidence_sources_count": 1,
-      "human_reviewed": false,
-      "triage": {
-        "included": true,
-        "kind": "measured development",
-        "score": 7,
-        "priority": "high",
-        "reason": "global commodity or infrastructure channel; concrete reported development; global commodity or infrastructure channel; measured or sharp change",
-        "source_role": "Publication count does not establish independent corroboration"
-      },
-      "news_group_id": "event-cc30b046993d95f943",
-      "situation_cluster": "hormuz-tanker-incidents",
-      "article_count": 7,
-      "publisher_names": [
-        "anadolu ajansı",
-        "aol.co.uk",
-        "euronews.com",
-        "kurdistan24",
-        "new york post",
-        "news24",
-        "newscord"
-      ],
-      "publisher_count_heuristic": 7,
-      "related_sources": [
-        {
-          "title": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz - Anadolu Ajansı",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGpXVDlvLVp4Z0M5XzB3VDlhSjd5b3BCeEpfRFJQV0Q3RWttWTUtOWZWY19VNkh6enlSTEhCX29HbjBmMFFDelZ0cWl2TGVKSEVVLTJyd05EWUJpWDl4MFpKdFB5TmtlRHVLV3M1YVJfME5DYnlyVnMyd09Jb0VLcW5ScXZZQzd3anozWlpkLVpfWXBqZHFtY0tvWjg2Uk5GNkowLTRMNGNwMFJCbEFrNGQ1eFl5UQ?oc=5",
-          "published": "2026-12-23T08:44:04+00:00",
-          "publisher_guess": "anadolu ajansı"
-        },
-        {
-          "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - AOL.co.uk",
-          "source": "Archive Hormuz Attacks Shipping recent",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWdmdERCc0RwQlpFeHlIOFc5UzB3U1dZZzhyaEhMczJJcEV4djI4YjdjanM1Ml9hUVBwRXduVTkwb09HRy01ZkxYVmhrRlJQLXpvcW9uaWgxNEtXaF9RdDUxTk95THVTSGZJNnZ5MjRKdHNzMzFFdnpXVXpCcHVIdVBn?oc=5",
-          "published": "2026-12-20T18:04:32+00:00",
-          "publisher_guess": "aol.co.uk"
-        },
-        {
-          "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - Euronews.com",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?oc=5",
-          "published": "2026-12-20T18:04:32+00:00",
-          "publisher_guess": "euronews.com"
-        },
-        {
-          "title": "IRGC Says Two More Tankers Exploded in Strait of Hormuz: 29 outlets compared - NewsCord",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTFRfeDZFMlFMVDRlRmpNTkR6Yjg4Uko4UG54N3hmbi0zMDYtd0ZLUHo2c1lTck1XbjdfV3BVdnhaSHFNajUtYW5zMkdJQ2V5YUU2QUdObXhIaDBIa0Q3VlQxeVhNdDBDM1diNFkzS1UxR2d2bGdqbzRxZVBWME05aktGV0RRM01oWHM1V2lnR3YtVG5UVlJBTXB3bUlYSkhieXNaSldkZV9LWUVDdmRNQkFCLXdQR014dHk1cTRxZmZzQzN3Tk5rMFlFTWI5YW8?oc=5",
-          "published": "2026-12-19T12:43:23+00:00",
-          "publisher_guess": "newscord"
-        },
-        {
-          "title": "Iran Says Four Oil Tankers Exploded After Hitting Mines in Strait of Hormuz - Kurdistan24",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaExUVkR0WTVXbUt2aG95dkdMZi1RdnpnMjdCX1hzNXVKdGxsQnJXS3FyakcxUUQzTVV3aE9wYmRaY05xajA5MHN1YUpJU0pNLXlBTm1XQkF0QjRaMkotVEs5bURQQzJBM1MwLXRtaEppdWRxeUFONlFFNG9VYU5vcFU0R1o3cHd4WVh5VUtRUzZoVE1WTXZ2SHEyNmZzeDFqeTVfSlRLTlJjS29YMEROdG5sUWo0dnJwcFNB?oc=5",
-          "published": "2026-12-18T10:22:07+00:00",
-          "publisher_guess": "kurdistan24"
-        },
-        {
-          "title": "Iran hits record eight oil tankers in the Strait of Hormuz - News24",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY01PRi1xbC0wWFB4T3RUdkdUYThGUWJvS0Q3ZlpLVzBJUUFnMnhBekl0Zk1CWEUwamRYbUI5RDhfOUZPb1RxREEtMThNM1F4RzNTblUwRVJKSUVhZWZvWEM1M09UWEYzalctdW5HdzhWUjNhaVBiTldQTDh0WlY3T2F2UzFQa3Z5TUFldmRsa2ZGeVo3T1RsZjlBczFyM3QwT0tEbXdZeTI1UDVuU0xjMWdRYWZWVnNSdE5zaVdCdnd6S3NYRDhuZjBDNGo0cDJXWkdic0taUEVZZDFiclFBVVM5T0gwYW85WW1Ia2puay1BWHVWMjdieGdNMzNMak85dEdOODhQTzZtellsdlHSAZMCQVVfeXFMUDJocV9EUXM2UWt2aTU0c1lrQVdYR1kzZGIwR2R1YnZvWkJ2U2FicjVRSlc0QUFWUVJ4SlhZaHFQSzdKQmNPM0hpblZiYUdzM1AzYmd5WDZuS0RWZW41Nldxd29QZjhuNEEtZ3RWSzl3THlrR2RtWlA1OWw1bHo4SnktN2dWV0diNDZHSU5kaTRiRFQwZTRUSnpka2o3QVItVF9Kb3hrM1FjaVVhVVc1LWJkeG1KQnBWWTJRUWhfYVJfbFRHUEJ1NHo4enNiczUtT1ota09MT3JtTEkyQUgtLWhmYk92LW5SOURPM1F6OXF6OXlzVnc4akdwUFhmT3FPWmd1RTZJWWh5T2luQkhpLUtzLXM?oc=5",
-          "published": "2026-12-18T01:50:42+00:00",
-          "publisher_guess": "news24"
-        },
-        {
-          "title": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post",
-          "source": "Archive Hormuz Oil recent",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHZ6M3NveUlTVm5vVVZMc1JqLS1ZdTdLVzNyeVRDOUpDLXlGWWsxNFdFWjcwQmF1NFU1dDc4OUFaRjVDYnVFRWthUmJWbXgtMU1zNHNUYVV3YURCLU1ORXdNSUJXZEZXek9yLUthRkloejF4eVgwRDljelVKdURGTlF6dnJERVZHZ1QyaXl1MEFWTU1tOWFnMGZPVjBmM3ExTzlXZWJZMW5fRXdDcncwYndSeFJ4Tml2XzFUTmpFd3NNN2JTemZDZzM2cTFESXkx?oc=5",
-          "published": "2026-12-17T20:14:00+00:00",
-          "publisher_guess": "new york post"
-        }
-      ],
-      "article_ids": [
-        "e3cbd5fc8da0893b87",
-        "a1c8e79fc855b8fc00",
-        "969cad8ab1a8bdce26",
-        "3f88146f2e67732177",
-        "8a63687a227c67e21e",
-        "67c67c4e0977053ef5",
-        "cc30b046993d95f943"
       ],
       "event_status": "Reported event candidate — not independently verified"
     }
